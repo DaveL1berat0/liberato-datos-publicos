@@ -1,14 +1,13 @@
 {
-  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifico hoy ante el Comite Bancario del Senado de EE.UU. y admitio que se detectaron equipos con chips de Nvidia contrabandeados hacia China, lo que eleva el riesgo regulatorio sobre semiconductores y presiona a los valores tecnologicos del NQ.",
-  "petroleo": "El Brent cotiza cerca de 95 USD/barril, moderando el fuerte salto de la sesion previa (WTI liquido en 86.41 USD, +4.01; Brent en 94.79 USD, +4.35) impulsado por las tensiones en el estrecho de Ormuz y las sanciones de EE.UU. a las exportaciones de petroleo de Iran, lo que añade riesgo de costos energeticos para los margenes tecnologicos.",
-  "catalizador": "El mercado de futuros de tasas (CME FedWatch) asigna una probabilidad cercana al 100% a una subida de 25 puntos basicos en la reunion de la Fed del 9 de diciembre, un giro inusual (alza en vez de recorte) que presiona a las acciones de alto crecimiento como las del NQ.",
+  "geopolitica": "Iran reporta nuevos incidentes con minas marinas y ataques a petroleros en el Estrecho de Ormuz este 3 de diciembre, mientras el CEO de Nvidia, Jensen Huang, testifica hoy ante el Comite Bancario del Senado de EE.UU. sobre controles de exportacion de chips a China, manteniendo bajo presion regulatoria a los semiconductores y el sentimiento de riesgo del NQ.",
+  "petroleo": "El WTI opera cerca de 86 USD/barril (~-1% en la sesion de Nueva York) y el Brent ronda 95-96 USD, tras ceder parte del salto reciente ligado a los ataques a petroleros en el Estrecho de Ormuz, lo que modera la prima de riesgo energetico que pesa sobre el apetito por activos de riesgo como el NQ.",
+  "catalizador": "El CME FedWatch asigna cerca de 91% de probabilidad a una subida de 25 puntos basicos en la reunion de la Fed del 9 de diciembre, un giro inusual hacia el alza de tasas que presiona a las acciones de alto crecimiento como las del NQ.",
   "sources": [
-    "CNBC 3 dic 2026 (testimonio Jensen Huang, Senado)",
-    "NPR 3 dic 2026 (testimonio Jensen Huang, Senado)",
-    "Al Jazeera 3 dic 2026 (testimonio Jensen Huang, Senado)",
-    "Trading Economics 3 dic 2026 (Brent ~95.32 USD)",
-    "Newsquawk 1 dic 2026 (settlement WTI 86.41 / Brent 94.79)",
-    "TradingView 3 dic 2026 (CME FedWatch, probabilidad alza Fed 9 dic)"
+    "Al Arabiya English 03-dic (IRGC: tanquero golpeado por mina en Ormuz)",
+    "Yahoo Finance/CNBC 03-dic (Huang ante Comite Bancario del Senado, Philly Semis -2.6%)",
+    "Benzinga/TradingView 03-dic sesion NY (WTI ~86.15 USD, -0.97%)",
+    "EnergyNow 02-03 dic (Brent >96 USD por ataques en Ormuz)",
+    "Binance/CME FedWatch 02-dic (91% prob. hike 25bp reunion Fed 9 dic)"
   ],
-  "as_of": "2026-12-03T18:05:32Z"
+  "as_of": "2026-12-03T20:05:54Z"
 }

@@ -1,12 +1,14 @@
 {
-  "geopolitica": "El comandante del mando militar iraní, Ali Abdollahi, amenazó con represalias contra infraestructura energética regional si instalaciones iraníes son atacadas, en medio de la escalada EE.UU.-Irán cerca del Estrecho de Ormuz, lo que mantiene elevada la prima de riesgo geopolítico que pesa sobre activos de riesgo como el NQ.",
-  "petroleo": "El Brent cae por debajo de 94 dólares y el WTI ronda los 85-87 dólares, presionados por un fuerte aumento de los inventarios de crudo en EE.UU. que compensa el temor a un corte de suministro por los choques en el Estrecho de Ormuz, un alivio marginal de costos energéticos para el NQ.",
-  "catalizador": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Comité Bancario del Senado de EE.UU. sobre los controles de exportación de chips de IA a China, manteniendo bajo presión a los semiconductores del Nasdaq mientras el mercado también espera el informe de empleo del viernes, clave para las expectativas de tasas de la Fed.",
+  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifico hoy ante el Comite Bancario del Senado de EE.UU. y admitio que se detectaron equipos con chips de Nvidia contrabandeados hacia China, lo que eleva el riesgo regulatorio sobre semiconductores y presiona a los valores tecnologicos del NQ.",
+  "petroleo": "El Brent cotiza cerca de 95 USD/barril, moderando el fuerte salto de la sesion previa (WTI liquido en 86.41 USD, +4.01; Brent en 94.79 USD, +4.35) impulsado por las tensiones en el estrecho de Ormuz y las sanciones de EE.UU. a las exportaciones de petroleo de Iran, lo que añade riesgo de costos energeticos para los margenes tecnologicos.",
+  "catalizador": "El mercado de futuros de tasas (CME FedWatch) asigna una probabilidad cercana al 100% a una subida de 25 puntos basicos en la reunion de la Fed del 9 de diciembre, un giro inusual (alza en vez de recorte) que presiona a las acciones de alto crecimiento como las del NQ.",
   "sources": [
-    "Shafaq News / Al Jazeera 2026-12-03 (amenaza iraní a infraestructura energética)",
-    "NPR Illinois / GVWire / TheWrap 2026-12-01 a 2026-12-03 09:00 ET (audiencia de Huang en el Senado)",
-    "Invezz 2026-12-03 (Brent por debajo de 94 USD)",
-    "FinScans 2026-12-03 ~07:11 ET (niveles WTI/Brent, inventarios EE.UU.)"
+    "CNBC 3 dic 2026 (testimonio Jensen Huang, Senado)",
+    "NPR 3 dic 2026 (testimonio Jensen Huang, Senado)",
+    "Al Jazeera 3 dic 2026 (testimonio Jensen Huang, Senado)",
+    "Trading Economics 3 dic 2026 (Brent ~95.32 USD)",
+    "Newsquawk 1 dic 2026 (settlement WTI 86.41 / Brent 94.79)",
+    "TradingView 3 dic 2026 (CME FedWatch, probabilidad alza Fed 9 dic)"
   ],
-  "as_of": "2026-12-03T17:07:02Z"
+  "as_of": "2026-12-03T18:05:32Z"
 }

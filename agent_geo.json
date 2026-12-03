@@ -1,11 +1,12 @@
 {
-  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifica hoy a las 10:00 ET ante el Comite Bancario del Senado de EE.UU. sobre controles de exportacion de chips a China, lo que mantiene presion y volatilidad sobre los futuros de semiconductores y del Nasdaq 100 (Senate Banking Committee; RealClearPolitics, 03-dic-2026).",
-  "petroleo": "El WTI cotiza cerca de 86.2 USD/barril (-0.86% vs el cierre previo de 86.99) y el Brent en torno a 94.4 USD/barril, con el aumento de inventarios y la produccion record de EE.UU. compensando los riesgos de suministro por el bloqueo en el Estrecho de Ormuz, lo que limita el traspaso de presion inflacionaria hacia el NQ intradia (EnergyNow, 03-dic-2026).",
+  "geopolitica": "La guerra EE.UU.-Iran continua con ataques a buques en el estrecho de Hormuz y la amenaza de Iran de atacar infraestructura energetica regional si golpean sus instalaciones, lo que mantiene elevada la prima de riesgo geopolitico y puede presionar al NQ via apetito de riesgo.",
+  "petroleo": "El Brent sube a unos 95.8-96 USD/barril (+0.6-1.1%) y el WTI a unos 87 USD/barril (+0.2%) por la escalada de choques EE.UU.-Iran en Hormuz, un alza de costos de energia que tiende a presionar a la baja a las tecnologicas del NQ.",
   "catalizador": "",
   "sources": [
-    "Senate Banking Committee 10:00 ET (03-dic-2026)",
-    "RealClearPolitics 03-dic-2026",
-    "EnergyNow 03-dic-2026"
+    "CNBC (03-dic-2026): Iran threatens to retaliate regionwide if its energy sites are hit",
+    "CNBC (02-dic-2026): Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+    "Investing.com (03-dic-2026): Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
+    "NationPress (03-dic-2026): Brent crude nears $96 on Hormuz tensions"
   ],
-  "as_of": "2026-12-03T14:06:19Z"
+  "as_of": "2026-12-03T14:40:07Z"
 }

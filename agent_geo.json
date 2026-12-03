@@ -1,12 +1,13 @@
 {
-  "geopolitica": "La guerra EE.UU.-Iran continua con ataques a buques en el estrecho de Hormuz y la amenaza de Iran de atacar infraestructura energetica regional si golpean sus instalaciones, lo que mantiene elevada la prima de riesgo geopolitico y puede presionar al NQ via apetito de riesgo.",
-  "petroleo": "El Brent sube a unos 95.8-96 USD/barril (+0.6-1.1%) y el WTI a unos 87 USD/barril (+0.2%) por la escalada de choques EE.UU.-Iran en Hormuz, un alza de costos de energia que tiende a presionar a la baja a las tecnologicas del NQ.",
-  "catalizador": "",
+  "geopolitica": "Irán (IRGC) reporta nuevos ataques a petroleros en el Estrecho de Ormuz (minas y un proyectil contra el gasero MT Glasgow) tras el bloqueo naval; escala la tensión EEUU-Irán-Israel y presiona el sentimiento de riesgo sobre el NQ.",
+  "petroleo": "Brent ronda 94-96 USD y WTI 85-86 USD, al alza por los ataques en Ormuz pero con el avance limitado por inventarios de crudo en EEUU en máximos y producción récord; el repunte del petróleo añade presión inflacionaria que pesa sobre el NQ.",
+  "catalizador": "El CEO de Nvidia, Jensen Huang, testifica hoy ~10:00 ET ante el Comité Bancario del Senado por controles de exportación y contrabando de chips a China, mientras una advertencia de la NSA sobre riesgos de cifrado ligados a IA golpeó a Nvidia y cripto, lastrando al Nasdaq.",
   "sources": [
-    "CNBC (03-dic-2026): Iran threatens to retaliate regionwide if its energy sites are hit",
-    "CNBC (02-dic-2026): Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
-    "Investing.com (03-dic-2026): Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
-    "NationPress (03-dic-2026): Brent crude nears $96 on Hormuz tensions"
+    "RealClearPolitics 10:00 ET (03/12)",
+    "CNBC Live Updates (02-03/12)",
+    "Yahoo Finance (03/12)",
+    "Axios (30/11)",
+    "EnergyNow / Reuters (03/12)"
   ],
-  "as_of": "2026-12-03T14:40:07Z"
+  "as_of": "2026-12-03T15:05:38Z"
 }

@@ -1,13 +1,11 @@
 {
-  "geopolitica": "Irán (IRGC) reporta nuevos ataques a petroleros en el Estrecho de Ormuz (minas y un proyectil contra el gasero MT Glasgow) tras el bloqueo naval; escala la tensión EEUU-Irán-Israel y presiona el sentimiento de riesgo sobre el NQ.",
-  "petroleo": "Brent ronda 94-96 USD y WTI 85-86 USD, al alza por los ataques en Ormuz pero con el avance limitado por inventarios de crudo en EEUU en máximos y producción récord; el repunte del petróleo añade presión inflacionaria que pesa sobre el NQ.",
-  "catalizador": "El CEO de Nvidia, Jensen Huang, testifica hoy ~10:00 ET ante el Comité Bancario del Senado por controles de exportación y contrabando de chips a China, mientras una advertencia de la NSA sobre riesgos de cifrado ligados a IA golpeó a Nvidia y cripto, lastrando al Nasdaq.",
+  "geopolitica": "El jefe del estado mayor de las fuerzas armadas de Iran, Ali Abdollahi, amenazo el 2-3 de diciembre con atacar infraestructura energetica regional si instalaciones iranies son golpeadas, en medio de una escalada de choques EEUU-Iran en el estrecho de Ormuz que eleva el riesgo geopolitico para activos de riesgo como el NQ.",
+  "petroleo": "El Brent cotiza en torno a 95.02 USD/barril (-0.33%) y el WTI en torno a 86.78 USD/barril (-0.25%) este jueves, presionados por las tensiones en el estrecho de Ormuz, lo que encarece insumos energeticos y añade presion bajista sobre el NQ intradia.",
+  "catalizador": "",
   "sources": [
-    "RealClearPolitics 10:00 ET (03/12)",
-    "CNBC Live Updates (02-03/12)",
-    "Yahoo Finance (03/12)",
-    "Axios (30/11)",
-    "EnergyNow / Reuters (03/12)"
+    "CNBC 2026-12-03 (Iran war / Hormuz oil)",
+    "Times of Earth 2026-12-03 (Iran threatens regional energy sites)",
+    "Middle East Monitor 2026-12-03 (Iran energy infrastructure threat)"
   ],
-  "as_of": "2026-12-03T15:05:38Z"
+  "as_of": "2026-12-03T15:39:37Z"
 }

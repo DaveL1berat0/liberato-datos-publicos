@@ -1,13 +1,12 @@
 {
-  "geopolitica": "El jefe del estado mayor de las fuerzas armadas de Iran, Ali Abdollahi, amenazo el 2-3 de diciembre con atacar infraestructura energetica regional si instalaciones iranies son golpeadas, en medio de una escalada de choques EEUU-Iran en el estrecho de Ormuz que eleva el riesgo geopolitico para activos de riesgo como el NQ.",
-  "petroleo": "El WTI cae a 86.24 USD/barril (-0.86%) y el Brent a 94.36 USD/barril (-1.12%) frente al cierre del miercoles, por el aumento de inventarios de crudo en EEUU que contrarresta el temor por ataques en el estrecho de Ormuz, un alivio marginal de costos energeticos ligeramente positivo para el NQ.",
-  "catalizador": "El CEO de Nvidia, Jensen Huang, testifico hoy ante el Senado de EEUU y admitio que chips de la compania fueron contrabandeados a China pese a los controles de exportacion; los futuros cayeron antes de la audiencia (Nasdaq 100 E-mini -1.28% a las 07:20 ET) en medio de temores de una Fed mas hawkish, anticipando presion bajista en la apertura del NQ.",
+  "geopolitica": "El comandante del mando militar iraní, Ali Abdollahi, amenazó con represalias contra infraestructura energética regional si instalaciones iraníes son atacadas, en medio de la escalada EE.UU.-Irán cerca del Estrecho de Ormuz, lo que mantiene elevada la prima de riesgo geopolítico que pesa sobre activos de riesgo como el NQ.",
+  "petroleo": "El Brent cae por debajo de 94 dólares y el WTI ronda los 85-87 dólares, presionados por un fuerte aumento de los inventarios de crudo en EE.UU. que compensa el temor a un corte de suministro por los choques en el Estrecho de Ormuz, un alivio marginal de costos energéticos para el NQ.",
+  "catalizador": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Comité Bancario del Senado de EE.UU. sobre los controles de exportación de chips de IA a China, manteniendo bajo presión a los semiconductores del Nasdaq mientras el mercado también espera el informe de empleo del viernes, clave para las expectativas de tasas de la Fed.",
   "sources": [
-    "CNBC 2026-12-03 (Iran war / Hormuz oil)",
-    "Times of Earth 2026-12-03 (Iran threatens regional energy sites)",
-    "Middle East Monitor 2026-12-03 (Iran energy infrastructure threat)",
-    "Reuters via EnergyNow 2026-12-03 (oil prices wrap)",
-    "Reuters/Yahoo Finance 2026-12-03 07:20 ET (Huang Senate hearing, futures)"
+    "Shafaq News / Al Jazeera 2026-12-03 (amenaza iraní a infraestructura energética)",
+    "NPR Illinois / GVWire / TheWrap 2026-12-01 a 2026-12-03 09:00 ET (audiencia de Huang en el Senado)",
+    "Invezz 2026-12-03 (Brent por debajo de 94 USD)",
+    "FinScans 2026-12-03 ~07:11 ET (niveles WTI/Brent, inventarios EE.UU.)"
   ],
-  "as_of": "2026-12-03T16:07:09Z"
+  "as_of": "2026-12-03T17:07:02Z"
 }

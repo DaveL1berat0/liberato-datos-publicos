@@ -1,13 +1,10 @@
 {
-  "geopolitica": "Iran reporta nuevos incidentes con minas marinas y ataques a petroleros en el Estrecho de Ormuz este 3 de diciembre, mientras el CEO de Nvidia, Jensen Huang, testifica hoy ante el Comite Bancario del Senado de EE.UU. sobre controles de exportacion de chips a China, manteniendo bajo presion regulatoria a los semiconductores y el sentimiento de riesgo del NQ.",
-  "petroleo": "El WTI opera cerca de 86 USD/barril (~-1% en la sesion de Nueva York) y el Brent ronda 95-96 USD, tras ceder parte del salto reciente ligado a los ataques a petroleros en el Estrecho de Ormuz, lo que modera la prima de riesgo energetico que pesa sobre el apetito por activos de riesgo como el NQ.",
-  "catalizador": "El CME FedWatch asigna cerca de 91% de probabilidad a una subida de 25 puntos basicos en la reunion de la Fed del 9 de diciembre, un giro inusual hacia el alza de tasas que presiona a las acciones de alto crecimiento como las del NQ.",
+  "geopolitica": "La audiencia en el Senado de EEUU al CEO de Nvidia, Jensen Huang, por sus vínculos y la exportación de chips de IA a China eleva el riesgo regulatorio tecnológico y arrastra a la baja los futuros del Nasdaq-100 esta mañana (Reuters 08:30 ET).",
+  "petroleo": "El Brent cerró el martes en 95.33 USD y el WTI en 86.99 USD, sostenidos por nuevos ataques a buques en el Estrecho de Ormuz que mantienen elevada la prima de riesgo geopolítico del crudo (CNBC, cierre del 02/12).",
+  "catalizador": "El temor a una Reserva Federal más hawkish de lo esperado antes de la decisión del 9 de diciembre, junto con la espera del informe de empleo del viernes, añade presión bajista sobre los futuros del NQ esta mañana (Reuters 08:30 ET).",
   "sources": [
-    "Al Arabiya English 03-dic (IRGC: tanquero golpeado por mina en Ormuz)",
-    "Yahoo Finance/CNBC 03-dic (Huang ante Comite Bancario del Senado, Philly Semis -2.6%)",
-    "Benzinga/TradingView 03-dic sesion NY (WTI ~86.15 USD, -0.97%)",
-    "EnergyNow 02-03 dic (Brent >96 USD por ataques en Ormuz)",
-    "Binance/CME FedWatch 02-dic (91% prob. hike 25bp reunion Fed 9 dic)"
+    "Reuters 08:30 ET (vía Yahoo Finance)",
+    "CNBC 02/12 (cierre)"
   ],
-  "as_of": "2026-12-03T20:05:54Z"
+  "as_of": "2026-12-03T21:05:50Z"
 }

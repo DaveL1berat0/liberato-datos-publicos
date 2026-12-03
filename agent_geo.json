@@ -1,11 +1,11 @@
 {
-  "geopolitica": "El Senado de EE.UU. interroga hoy a Jensen Huang (Nvidia) sobre el presunto desvio de chips a China, lo que presiona a las acciones de semiconductores y pesa sobre el NQ por su alto peso en tech/IA.",
-  "petroleo": "El Brent cotiza en torno a 95,02 USD/barril (-0,33%) y el WTI en 86,78 USD/barril (-0,25%), tras el repunte previo por los ataques en el Estrecho de Ormuz, manteniendo elevado el riesgo geopolitico sin presion inflacionaria inmediata sobre el NQ.",
-  "catalizador": "Los futuros del Nasdaq 100 caian 1,4% hacia las 07:47 ET por el desplome de Bitcoin a minimos de dos anos y la debilidad de Nvidia antes del testimonio de Huang, anticipando una apertura bajista en el NQ.",
+  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifica hoy a las 10:00 ET ante el Comite Bancario del Senado de EE.UU. sobre controles de exportacion de chips a China, lo que mantiene presion y volatilidad sobre los futuros de semiconductores y del Nasdaq 100 (Senate Banking Committee; RealClearPolitics, 03-dic-2026).",
+  "petroleo": "El WTI cotiza cerca de 86.2 USD/barril (-0.86% vs el cierre previo de 86.99) y el Brent en torno a 94.4 USD/barril, con el aumento de inventarios y la produccion record de EE.UU. compensando los riesgos de suministro por el bloqueo en el Estrecho de Ormuz, lo que limita el traspaso de presion inflacionaria hacia el NQ intradia (EnergyNow, 03-dic-2026).",
+  "catalizador": "",
   "sources": [
-    "CNBC 2026-12-03 - Jensen Huang testimony live updates (Senate Banking Committee)",
-    "Bloomberg 07:47 ET - US Futures Drop as Nvidia, Crypto Stocks Sink on AI Security Concerns",
-    "CNBC 2026-12-03 - Oil prices today: Brent, WTI (Hormuz tensions)"
+    "Senate Banking Committee 10:00 ET (03-dic-2026)",
+    "RealClearPolitics 03-dic-2026",
+    "EnergyNow 03-dic-2026"
   ],
-  "as_of": "2026-12-03T13:39:36Z"
+  "as_of": "2026-12-03T14:06:19Z"
 }

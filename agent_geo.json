@@ -1,10 +1,12 @@
 {
-  "geopolitica": "La audiencia en el Senado de EEUU al CEO de Nvidia, Jensen Huang, por sus vínculos y la exportación de chips de IA a China eleva el riesgo regulatorio tecnológico y arrastra a la baja los futuros del Nasdaq-100 esta mañana (Reuters 08:30 ET).",
-  "petroleo": "El Brent cerró el martes en 95.33 USD y el WTI en 86.99 USD, sostenidos por nuevos ataques a buques en el Estrecho de Ormuz que mantienen elevada la prima de riesgo geopolítico del crudo (CNBC, cierre del 02/12).",
-  "catalizador": "El temor a una Reserva Federal más hawkish de lo esperado antes de la decisión del 9 de diciembre, junto con la espera del informe de empleo del viernes, añade presión bajista sobre los futuros del NQ esta mañana (Reuters 08:30 ET).",
+  "geopolitica": "El Congreso de EE.UU. se acerca a aprobar controles mas estrictos a la exportacion de chips de IA a China, atados al proyecto de ley de defensa (NDAA), lo que eleva la presion regulatoria sobre semiconductores y puede pesar sobre los grandes nombres tecnologicos del Nasdaq (Bloomberg, 04-dic).",
+  "petroleo": "El Brent cerro el jueves en 92.94 USD (-2.5%) y el WTI en 84.36 USD (-3%), ya que el exceso de oferta y los inventarios record en EE.UU. superaron el temor por los ataques a petroleros en el Golfo, lo que reduce la presion inflacionaria y actua como viento de cola moderado para el NQ (CNBC, 03-dic cierre).",
+  "catalizador": "Los mercados esperan el informe de empleo de noviembre (NFP) que se publica hoy a las 8:30 ET, con consenso de 86,000 empleos frente a 165,000 en octubre, de cara a la reunion de la Fed del 9 de diciembre donde se prioriza un movimiento de 25 pb (91.5% segun CME FedWatch); una sorpresa en el dato puede generar fuerte volatilidad intradia en el NQ (CNBC/Bloomberg, 03-04 dic).",
   "sources": [
-    "Reuters 08:30 ET (vía Yahoo Finance)",
-    "CNBC 02/12 (cierre)"
+    "Bloomberg 04-dic-2026 (chip curbs China)",
+    "CNBC 03-dic-2026 (cierre petroleo)",
+    "CNBC 03-dic-2026 (expectativas NFP)",
+    "Bloomberg 04-dic-2026 (jobs data y Fed)"
   ],
-  "as_of": "2026-12-03T21:05:50Z"
+  "as_of": "2026-12-04T03:20:01Z"
 }

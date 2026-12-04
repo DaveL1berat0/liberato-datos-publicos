@@ -1,12 +1,12 @@
 {
-  "geopolitica": "",
-  "petroleo": "El WTI cae ~2.5% a 82.24 USD y el Brent ~2.5% a 90.60 USD en la premarket del viernes, presionados por fortaleza del dolar y cautela ante el dato de empleo de EE.UU., lo que resta soporte a activos de riesgo antes de la apertura del NQ.",
-  "catalizador": "La nomina no agricola de noviembre sorprendio a la baja (-6,000 vs +80,000/90,000 esperados) con desempleo en 4.0%, publicada por el BLS a las 08:30 ET; es el ultimo dato clave antes de la reunion de la Fed del 8-9 de diciembre y añade volatilidad de corto plazo al NQ.",
+  "geopolitica": "Iran amenaza con destruir infraestructura energetica regional si atacan sus instalaciones, con la escalada en el Estrecho de Ormuz en su punto mas intenso desde el verano, lo que sostiene la aversion al riesgo en los mercados (CNBC, 03/12).",
+  "petroleo": "El Brent cae 0.85% a USD 92.15 y el WTI retrocede 0.76% a USD 83.72 por el aumento de inventarios en EEUU que compensa los temores de disrupcion en Oriente Medio, aliviando presion inflacionaria para el NQ (CNBC, 02:32 ET).",
+  "catalizador": "Un reporte del WSJ sobre el incumplimiento de la meta de ingresos de OpenAI hundio a semiconductores y neoclouds, llevando al Nasdaq-100 a caer hasta 2.7% intradia, agravado por un dato de nominas de noviembre sorpresivamente debil publicado a las 08:30 ET que redujo las apuestas de alza de tasas de la Fed (CNBC/Bloomberg, 10:06 ET).",
   "sources": [
-    "CNBC 08:30 ET",
-    "BLS (bls.gov) 08:30 ET",
-    "FXStreet 09:30 ET",
-    "TradingKey premarket"
+    "CNBC 02:32 ET - Oil extends decline as rising US supply offsets Middle East disruptions",
+    "Bloomberg 10:06 ET - US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss",
+    "CNBC 08:30 ET - November jobs report release",
+    "CNBC 03/12 - Iran threatens to retaliate regionwide if its energy sites are hit"
   ],
-  "as_of": "2026-12-04T18:05:55Z"
+  "as_of": "2026-12-04T19:04:59Z"
 }

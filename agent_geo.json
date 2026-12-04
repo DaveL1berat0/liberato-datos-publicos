@@ -1,13 +1,12 @@
 {
-  "geopolitica": "",
-  "petroleo": "El Brent cae a unos 92-93 USD/barril y el WTI a unos 84 USD/barril (ambos entre -2.5% y -3% en la sesion), por expectativas de oferta global suficiente que compensan la tension en Medio Oriente, lo que presiona el sentimiento de riesgo que pesa sobre el NQ en la apertura.",
-  "catalizador": "Los futuros del Nasdaq 100 caen entre 1.4% y 2.6% premercado tras un reporte del WSJ de que OpenAI cerro noviembre con ingresos anualizados cerca de 50,000 millones de USD, ~20% por debajo de su meta interna del Q4, golpeando a semiconductoras y neoclouds; se suma el informe de empleo de noviembre publicado a las 8:30 ET, con nominas no agricolas cayendo 6,000 frente a +86,000 esperados, lo que añade presion bajista sobre el NQ antes de la apertura.",
+  "geopolitica": "Reportes de que OpenAI no alcanzaria sus objetivos internos de ingresos y de un posible retraso de Nvidia en la presentacion de su 10-Q desataron una venta en IA y semiconductores, arrastrando a los futuros del Nasdaq cerca de 1.8% en premarket.",
+  "petroleo": "El Brent cae a unos 91 USD/barril (-2%) y el WTI retrocede a unos 83 USD, por el aumento de inventarios de crudo y combustibles en EE.UU. (datos EIA) que contrarresta el temor a disrupciones en Oriente Medio por el conflicto en el Estrecho de Ormuz.",
+  "catalizador": "Mercados reaccionan al informe de nomina no agricola (NFP) de noviembre en EE.UU. publicado hoy, mas debil de lo esperado, lo que reactivo apuestas de recorte de tasas de la Fed y llevo el rendimiento del Treasury a 10 anos a cerca de 5.03%.",
   "sources": [
-    "CNBC 04-dic (openai-revenue-target-wsj)",
-    "Bloomberg 04-dic (futures-slip-on-openai-revenue-worries)",
-    "TipRanks 04-dic (nasdaq-futures-fall-openai-jobs-report)",
-    "Zeebiz 04-dic (crude-oil-price-crash-brent)",
-    "Sri Lanka Mirror 04-dic (crude-oil-prices-drop)"
+    "Bloomberg (premarket) 04-12-2026",
+    "TipRanks 04-12-2026",
+    "Reuters ~05:15 ET (oil wire, 1015 GMT)",
+    "Investrade Morning Preview 04-12-2026"
   ],
-  "as_of": "2026-12-04T14:39:20Z"
+  "as_of": "2026-12-04T15:06:24Z"
 }

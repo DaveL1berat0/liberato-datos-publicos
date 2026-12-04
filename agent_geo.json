@@ -1,10 +1,10 @@
 {
-  "geopolitica": "",
-  "petroleo": "El Brent cae a unos 92,27 USD/barril (-0,71%) y el WTI a 83,71 USD tras datos de la AIE que confirman un superavit de oferta global, aunque la prima de riesgo por tensiones en Oriente Medio persiste, lo que tiende a aliviar costos y favorecer al NQ.",
-  "catalizador": "Reportes de prensa de que OpenAI cerro noviembre muy por debajo de sus objetivos internos de ingresos hundieron los futuros del Nasdaq-100 hasta un 2,5% hacia las 01:00 ET, arrastrando premarket a semiconductoras como Nvidia, AMD, Broadcom e Intel y presionando con fuerza al NQ.",
+  "geopolitica": "La audiencia en el Senado de EEUU al CEO de Nvidia, Jensen Huang, por sus vínculos y la exportación de chips de IA a China eleva el riesgo regulatorio tecnológico y arrastra a la baja los futuros del Nasdaq-100 esta mañana (Reuters 08:30 ET).",
+  "petroleo": "El Brent cerró el martes en 95.33 USD y el WTI en 86.99 USD, sostenidos por nuevos ataques a buques en el Estrecho de Ormuz que mantienen elevada la prima de riesgo geopolítico del crudo (CNBC, cierre del 02/12).",
+  "catalizador": "El temor a una Reserva Federal más hawkish de lo esperado antes de la decisión del 9 de diciembre, junto con la espera del informe de empleo del viernes, añade presión bajista sobre los futuros del NQ esta mañana (Reuters 08:30 ET).",
   "sources": [
-    "CNBC 01:00 ET",
-    "FXStreet 01:53 ET"
+    "Reuters 08:30 ET (vía Yahoo Finance)",
+    "CNBC 02/12 (cierre)"
   ],
-  "as_of": "2026-12-04T11:05:32Z"
+  "as_of": "2026-12-03T21:05:50Z"
 }

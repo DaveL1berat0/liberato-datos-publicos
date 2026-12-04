@@ -1,12 +1,12 @@
 {
-  "geopolitica": "Reportes de que OpenAI no alcanzaria sus objetivos internos de ingresos y de un posible retraso de Nvidia en la presentacion de su 10-Q desataron una venta en IA y semiconductores, arrastrando a los futuros del Nasdaq cerca de 1.8% en premarket.",
-  "petroleo": "El Brent cae a unos 91 USD/barril (-2%) y el WTI retrocede a unos 83 USD, por el aumento de inventarios de crudo y combustibles en EE.UU. (datos EIA) que contrarresta el temor a disrupciones en Oriente Medio por el conflicto en el Estrecho de Ormuz.",
-  "catalizador": "Mercados reaccionan al informe de nomina no agricola (NFP) de noviembre en EE.UU. publicado hoy, mas debil de lo esperado, lo que reactivo apuestas de recorte de tasas de la Fed y llevo el rendimiento del Treasury a 10 anos a cerca de 5.03%.",
+  "geopolitica": "La tension Iran-EEUU en el Estrecho de Hormuz se modera hoy despues de que Reuters y AP no logran verificar las ultimas afirmaciones iranies de ataques con minas contra petroleros, reduciendo momentaneamente la prima de riesgo geopolitico que presiona al apetito por riesgo del NQ.",
+  "petroleo": "El Brent cae cerca de 2.4% a unos 90.7 USD/barril y el WTI baja a cerca de 82.4 USD/barril este viernes, al desestimar el mercado las nuevas alegaciones iranies de minas en Hormuz en medio de temores de exceso de oferta, lo que alivia la presion inflacionaria y resulta marginalmente positivo para el NQ.",
+  "catalizador": "Los futuros del Nasdaq 100 cayeron hasta 2.2% hacia las 04:55 ET (recortando a ~1.6% hacia las 07:33 ET) tras un reporte del WSJ de que OpenAI cerro noviembre con ingresos ~20% por debajo de su meta, golpeando a Nvidia, AMD y Broadcom (-4% a -5%) horas antes del dato de empleo (NFP) de las 08:30 ET, catalizador clave para el NQ en la apertura de hoy.",
   "sources": [
-    "Bloomberg (premarket) 04-12-2026",
-    "TipRanks 04-12-2026",
-    "Reuters ~05:15 ET (oil wire, 1015 GMT)",
-    "Investrade Morning Preview 04-12-2026"
+    "FinScans 04/12/2026 (Hormuz/petroleo)",
+    "TechFlowPost/Reuters 04:55 ET (Nasdaq futuros)",
+    "Swingfolio/Reuters 07:33 ET (Nasdaq futuros)",
+    "TradingKey 07:43 ET (chips premarket)"
   ],
-  "as_of": "2026-12-04T15:06:24Z"
+  "as_of": "2026-12-04T15:40:05Z"
 }

@@ -1,11 +1,12 @@
 {
-  "geopolitica": "",
-  "petroleo": "",
-  "catalizador": "Los futuros del Nasdaq cayeron hasta -2.6% en el premarket tras reportes de que los ingresos anualizados de OpenAI quedarian unos 20.000 millones de dolares por debajo de su objetivo, golpeando a semiconductores y al resto del trade de IA; el informe de nominas no agricolas de noviembre se publica hoy a las 8:30 ET y es el proximo catalizador de volatilidad intradia para el NQ.",
+  "geopolitica": "Iran amenaza con atacar infraestructura energetica de toda la region si EE.UU. o Israel golpean sus instalaciones, manteniendo elevada la prima de riesgo geopolitico en Oriente Medio y presionando levemente el apetito por riesgo que afecta al NQ (CNBC, 03/12).",
+  "petroleo": "El Brent cae a 92,15 USD/barril (-0,85%) y el WTI a 83,72 USD/barril (-0,76%) en la madrugada del 04/12, por el aumento de inventarios de crudo en EE.UU. que compensa el temor a disrupciones en Oriente Medio, un retroceso que alivia presion inflacionaria y es marginalmente favorable para el NQ (CNBC, 04/12 02:32 ET).",
+  "catalizador": "Los futuros del Nasdaq-100 caen con fuerza (entre -1,8% y -2,6% segun el horario) tras un reporte del WSJ de que OpenAI cerro noviembre con ingresos anualizados de ~50.000 millones de USD, cerca de 20% por debajo de su objetivo interno del cuarto trimestre, golpeando a todo el complejo de IA y semiconductores justo antes del dato de nomina no agricola (CNBC/Yahoo Finance, 04/12 05:42-08:54 ET).",
   "sources": [
-    "premarketdaily.com 04-dic-2026 (premarket ET)",
-    "thecompanychronicle.com 04-dic-2026 (premarket ET, nominas 8:30 ET)",
-    "squawknews.com 04-dic-2026 (premarket ET)"
+    "CNBC 03/12",
+    "CNBC 04/12 02:32 ET",
+    "Yahoo Finance 04/12 05:42 ET",
+    "CNBC 04/12 08:54 ET"
   ],
-  "as_of": "2026-12-04T12:05:55Z"
+  "as_of": "2026-12-04T12:39:22Z"
 }

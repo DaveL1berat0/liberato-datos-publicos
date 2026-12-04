@@ -1,10 +1,11 @@
 {
-  "geopolitica": "Los futuros del Nasdaq-100 cayeron un 1.8% en la premarket del viernes tras un reporte del Wall Street Journal de que OpenAI no está cumpliendo sus objetivos internos de ingresos del 4T, golpeando a semiconductores (AMD, Intel y Lam Research bajaban más de 5%; Broadcom y Nvidia cerca de 4%).",
-  "petroleo": "El Brent cotiza en torno a 91.99 dólares por barril, retrocediendo desde el pico semanal de 96.55, pese a nuevos reportes de minas en petroleros y ataques hutíes contra infraestructura energética saudí en el Golfo.",
-  "catalizador": "",
+  "geopolitica": "",
+  "petroleo": "",
+  "catalizador": "Los futuros del Nasdaq cayeron hasta -2.6% en el premarket tras reportes de que los ingresos anualizados de OpenAI quedarian unos 20.000 millones de dolares por debajo de su objetivo, golpeando a semiconductores y al resto del trade de IA; el informe de nominas no agricolas de noviembre se publica hoy a las 8:30 ET y es el proximo catalizador de volatilidad intradia para el NQ.",
   "sources": [
-    "CNBC (stock-market-today-live-updates, premarket viernes 4 dic 2026)",
-    "Oilprice.com (Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure, 3 dic 2026)"
+    "premarketdaily.com 04-dic-2026 (premarket ET)",
+    "thecompanychronicle.com 04-dic-2026 (premarket ET, nominas 8:30 ET)",
+    "squawknews.com 04-dic-2026 (premarket ET)"
   ],
-  "as_of": "2026-12-04T11:39:31Z"
+  "as_of": "2026-12-04T12:05:55Z"
 }

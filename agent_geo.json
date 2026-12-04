@@ -1,13 +1,12 @@
 {
-  "geopolitica": "La Guardia Revolucionaria iraní afirma que tres petroleros chocaron con minas en el estrecho de Hormuz durante la noche, pero EEUU (CENTCOM) no confirma minas en las rutas principales y la denuncia no está verificada de forma independiente; Teherán insiste en mantener cerrado Hormuz hasta que EEUU cumpla 7 demandas, sosteniendo la prima de riesgo que presiona al NQ.",
-  "petroleo": "El Brent cae 0,9% a 92,10 USD/barril y el WTI baja 0,92% a 83,58 USD esta mañana, ya que el aumento de inventarios en EEUU y las expectativas de superávit global compensan el riesgo por los ataques/minas en Hormuz, lo que alivia algo la presión inflacionaria sobre el NQ.",
-  "catalizador": "El informe de empleo de noviembre decepcionó (nóminas -6.000 vs +90.000 esperado, desempleo 4,0%) y se sumó a un desplome en IA/semis tras un reporte del WSJ de que los ingresos de OpenAI se estancaron ~20% por debajo de su meta interna, hundiendo a Nvidia (-7,8% hacia las 10:00 ET) y Arm (-6,8% hacia las 05:22 ET) y arrastrando a los futuros del Nasdaq 100 cerca de 2,5%-2,6%, el principal lastre intradía para el NQ.",
+  "geopolitica": "Francia y Reino Unido lideran hoy en Paris una cumbre con unos 40 paises para endurecer sanciones contra la 'flota fantasma' rusa (mas inspecciones y embargos navales), parte del 22o paquete de sanciones de la UE; riesgo geopolitico que sostiene primas de riesgo pero con impacto limitado e indirecto en el NQ intradia.",
+  "petroleo": "El Brent cae por debajo de 91 USD/barril (-2.1% hoy, tras un -2.5% el jueves) lastrado por la produccion de crudo en EE.UU. en maximos record; el abaratamiento energetico alivia presion inflacionaria y resulta ligeramente positivo para el NQ.",
+  "catalizador": "El informe de empleo de noviembre en EE.UU. sorprendio a la baja (nominas no agricolas -6.000 vs +90.000 esperado, desempleo 4,0%), lo que reduce la probabilidad de un tono hawkish de la Fed y presiona a la baja los rendimientos del Tesoro, favoreciendo al NQ.",
   "sources": [
-    "AP/Al Jazeera 04-dic (Iran dice que 3 petroleros chocaron con minas en Hormuz)",
-    "Reuters 04-dic (Brent -0.9% a 92.10 USD, WTI -0.92% a 83.58 USD)",
-    "BLS/Reuters poll 04-dic 08:30 ET (nóminas de noviembre -6K vs +90K esperado)",
-    "CNBC 04-dic 10:00 ET (Nvidia -7.8% tras reporte de ingresos de OpenAI)",
-    "CNBC 04-dic (futuros Nasdaq 100 -2.5% a -2.6%)"
+    "CNBC 08:30 ET",
+    "Reuters 05:15 ET",
+    "Reuters 01-dic",
+    "France24/AFP 04-dic"
   ],
-  "as_of": "2026-12-04T16:05:30Z"
+  "as_of": "2026-12-04T17:06:40Z"
 }

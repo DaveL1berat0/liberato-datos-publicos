@@ -1,12 +1,13 @@
 {
-  "geopolitica": "Iran renovo la amenaza de represalia regional contra infraestructura energetica en Oriente Medio si sus instalaciones son atacadas, mientras EE.UU. mantiene un bloqueo naval y sanciones economicas contra Teheran, lo que sostiene la prima de riesgo geopolitico y presiona el apetito por riesgo en el NQ.",
-  "petroleo": "El Brent cerro el jueves con una caida de 2.5% a 92.94 USD/barril y el WTI retrocedio 3% a 84.36 USD/barril, por el aumento de inventarios y la produccion record de EE.UU. que compensaron el temor a ataques iranies en el Golfo; un petroleo mas barato alivia la presion inflacionaria y es un leve soporte para el NQ.",
-  "catalizador": "El informe de empleo de noviembre sorprendio a la baja (nomina no agricola -6,000 vs +90,000 esperados, desempleo bajo a 4%) y se sumo a un reporte del WSJ sobre ingresos debiles de OpenAI, hundiendo a tecnologicas de IA (CoreWeave, ARM, Nvidia) y a los futuros del Nasdaq-100 mas de 2% en el premarket del viernes.",
+  "geopolitica": "",
+  "petroleo": "El Brent cae a unos 92-93 USD/barril y el WTI a unos 84 USD/barril (ambos entre -2.5% y -3% en la sesion), por expectativas de oferta global suficiente que compensan la tension en Medio Oriente, lo que presiona el sentimiento de riesgo que pesa sobre el NQ en la apertura.",
+  "catalizador": "Los futuros del Nasdaq 100 caen entre 1.4% y 2.6% premercado tras un reporte del WSJ de que OpenAI cerro noviembre con ingresos anualizados cerca de 50,000 millones de USD, ~20% por debajo de su meta interna del Q4, golpeando a semiconductoras y neoclouds; se suma el informe de empleo de noviembre publicado a las 8:30 ET, con nominas no agricolas cayendo 6,000 frente a +86,000 esperados, lo que añade presion bajista sobre el NQ antes de la apertura.",
   "sources": [
-    "CNBC 03-dic-2026 (Iran/bloqueo naval)",
-    "CNBC 03-dic-2026 (cierre petroleo)",
-    "Bloomberg 04-dic-2026 (informe de empleo)",
-    "CNBC 04-dic-2026 (premarket Nasdaq-100/OpenAI)"
+    "CNBC 04-dic (openai-revenue-target-wsj)",
+    "Bloomberg 04-dic (futures-slip-on-openai-revenue-worries)",
+    "TipRanks 04-dic (nasdaq-futures-fall-openai-jobs-report)",
+    "Zeebiz 04-dic (crude-oil-price-crash-brent)",
+    "Sri Lanka Mirror 04-dic (crude-oil-prices-drop)"
   ],
-  "as_of": "2026-12-04T14:06:14Z"
+  "as_of": "2026-12-04T14:39:20Z"
 }

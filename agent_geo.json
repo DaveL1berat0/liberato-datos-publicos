@@ -1,10 +1,10 @@
 {
-  "geopolitica": "La audiencia en el Senado de EEUU al CEO de Nvidia, Jensen Huang, por sus vínculos y la exportación de chips de IA a China eleva el riesgo regulatorio tecnológico y arrastra a la baja los futuros del Nasdaq-100 esta mañana (Reuters 08:30 ET).",
-  "petroleo": "El Brent cerró el martes en 95.33 USD y el WTI en 86.99 USD, sostenidos por nuevos ataques a buques en el Estrecho de Ormuz que mantienen elevada la prima de riesgo geopolítico del crudo (CNBC, cierre del 02/12).",
-  "catalizador": "El temor a una Reserva Federal más hawkish de lo esperado antes de la decisión del 9 de diciembre, junto con la espera del informe de empleo del viernes, añade presión bajista sobre los futuros del NQ esta mañana (Reuters 08:30 ET).",
+  "geopolitica": "Los futuros del Nasdaq-100 cayeron un 1.8% en la premarket del viernes tras un reporte del Wall Street Journal de que OpenAI no está cumpliendo sus objetivos internos de ingresos del 4T, golpeando a semiconductores (AMD, Intel y Lam Research bajaban más de 5%; Broadcom y Nvidia cerca de 4%).",
+  "petroleo": "El Brent cotiza en torno a 91.99 dólares por barril, retrocediendo desde el pico semanal de 96.55, pese a nuevos reportes de minas en petroleros y ataques hutíes contra infraestructura energética saudí en el Golfo.",
+  "catalizador": "",
   "sources": [
-    "Reuters 08:30 ET (vía Yahoo Finance)",
-    "CNBC 02/12 (cierre)"
+    "CNBC (stock-market-today-live-updates, premarket viernes 4 dic 2026)",
+    "Oilprice.com (Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure, 3 dic 2026)"
   ],
-  "as_of": "2026-12-03T21:05:50Z"
+  "as_of": "2026-12-04T11:39:31Z"
 }

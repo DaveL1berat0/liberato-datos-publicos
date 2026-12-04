@@ -1,11 +1,11 @@
 {
-  "geopolitica": "El Congreso de EE.UU. se acerca a aprobar restricciones mas duras a la exportacion de chips de IA a China (AI Overwatch Act, Chip Security Act y Match Act) adjuntas al proyecto de ley de defensa, lo que presiona a la baja a semiconductores y tecnologia dentro del NQ.",
-  "petroleo": "El Brent cae 0.85% a 92.15 USD/barril y el WTI baja 0.76% a 83.72 USD/barril, por el aumento de inventarios e inventarios de combustible en EE.UU. que compensa las tensiones Iran-EE.UU., un lastre leve para el sentimiento de riesgo que pesa sobre el NQ.",
-  "catalizador": "Los futuros del Nasdaq caen hasta 2.6% en premarket tras un reporte del WSJ que indica que OpenAI cerro noviembre con ingresos anualizados de unos 50,000 millones de USD, cerca de 20% por debajo de su meta interna del cuarto trimestre, hundiendo a neoclouds y chips (ARM, AMD, NVIDIA) y arrastrando al NQ.",
+  "geopolitica": "El Congreso de EE.UU. se acerca a aprobar controles mas duros a la exportacion de chips de IA a China (Chip Security Act, AI Overwatch Act, Match Act) justo tras el testimonio de Jensen Huang ante el Senado, lo que presiona a la baja a semiconductores como Nvidia, AMD y ARM y arrastra al NQ.",
+  "petroleo": "El Brent cotiza cerca de 95 USD y el WTI cerca de 87 USD, sostenidos por ataques a petroleros en el Estrecho de Ormuz y amenazas de Iran de golpear infraestructura energetica regional, lo que mantiene el riesgo inflacionario y limita el apetito por riesgo en el NQ.",
+  "catalizador": "Un reporte del Wall Street Journal de que OpenAI no alcanzaria sus metas de ingresos del cuarto trimestre desato una venta masiva en IA y semiconductores (Nvidia, AMD, ARM, CoreWeave, Nebius) esta madrugada, hundiendo los futuros del Nasdaq-100 cerca de -2.6% en el premarket del viernes.",
   "sources": [
-    "Bloomberg hoy 04-dic (premarket)",
-    "Reuters/Bloomberg 02:32 ET",
-    "CNBC hoy 04-dic (premarket)"
+    "Bloomberg 04-dic-2026 (AM ET)",
+    "CNBC 04-dic-2026 (premarket)",
+    "CNBC 03-dic-2026"
   ],
-  "as_of": "2026-12-04T13:06:07Z"
+  "as_of": "2026-12-04T13:38:59Z"
 }

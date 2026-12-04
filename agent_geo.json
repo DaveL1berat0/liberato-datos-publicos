@@ -1,11 +1,12 @@
 {
-  "geopolitica": "Irán amenaza con atacar infraestructura energética regional tras nuevos ataques con minas a petroleros en el Estrecho de Ormuz, lo que sostiene un sesgo de aversión al riesgo que puede presionar al NQ si la escalada se confirma.",
-  "petroleo": "El Brent cerró el 3-dic en 92,94 USD/b (-2,5%) y el WTI en 84,36 USD/b (-3%), al compensar el aumento de inventarios y la producción récord en EE.UU. el riesgo por los ataques a petroleros en Ormuz; un crudo más barato alivia presión inflacionaria y es relativamente favorable para el NQ.",
-  "catalizador": "",
+  "geopolitica": "El secretario del Tesoro Scott Bessent afirmó que la 'Operación Economic Outcast' (sanciones para asfixiar la economía de Irán) está logrando un 'éxito' notable, lo que mantiene la prima de riesgo geopolítico en Oriente Medio y pesa sobre el apetito por riesgo del NQ hoy.",
+  "petroleo": "El Brent cae a unos 92 USD/barril (-0.9%) y el WTI retrocede en línea (en torno a -2%) por un aumento de los inventarios de crudo y combustibles en EEUU reportado hoy, lo que reduce la presión inflacionaria y es en principio un alivio marginal para el NQ.",
+  "catalizador": "Los futuros del Nasdaq-100 caen con fuerza (entre -1.8% y -2.6% según la lectura) tras un reporte de que OpenAI no alcanzó sus metas internas de ingresos/usuarios, golpeando a toda la cadena de IA (Nvidia, Oracle, AMD, CoreWeave), mientras el mercado espera el dato de nóminas no agrícolas (nonfarm payrolls) de noviembre.",
   "sources": [
-    "CNBC 03-dic",
-    "CNBC 02-dic",
-    "Bloomberg 03-dic"
+    "Benzinga 04-dic (futuros caen tras comentarios de Bessent sobre Irán)",
+    "Reuters 04-dic (Brent cae a 92 USD/barril por inventarios de EEUU)",
+    "Investing.com 01:00 ET (Nasdaq 100 futures -2.57% a 26,948.0 pts)",
+    "Yahoo Finance 04-dic (Nasdaq futures -2.6% por dudas de financiamiento de OpenAI; a la espera de nonfarm payrolls)"
   ],
-  "as_of": "2026-12-04T20:06:01Z"
+  "as_of": "2026-12-04T21:06:57Z"
 }

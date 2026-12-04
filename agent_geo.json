@@ -1,12 +1,11 @@
 {
-  "geopolitica": "Iran amenaza con destruir infraestructura energetica regional si atacan sus instalaciones, con la escalada en el Estrecho de Ormuz en su punto mas intenso desde el verano, lo que sostiene la aversion al riesgo en los mercados (CNBC, 03/12).",
-  "petroleo": "El Brent cae 0.85% a USD 92.15 y el WTI retrocede 0.76% a USD 83.72 por el aumento de inventarios en EEUU que compensa los temores de disrupcion en Oriente Medio, aliviando presion inflacionaria para el NQ (CNBC, 02:32 ET).",
-  "catalizador": "Un reporte del WSJ sobre el incumplimiento de la meta de ingresos de OpenAI hundio a semiconductores y neoclouds, llevando al Nasdaq-100 a caer hasta 2.7% intradia, agravado por un dato de nominas de noviembre sorpresivamente debil publicado a las 08:30 ET que redujo las apuestas de alza de tasas de la Fed (CNBC/Bloomberg, 10:06 ET).",
+  "geopolitica": "Irán amenaza con atacar infraestructura energética regional tras nuevos ataques con minas a petroleros en el Estrecho de Ormuz, lo que sostiene un sesgo de aversión al riesgo que puede presionar al NQ si la escalada se confirma.",
+  "petroleo": "El Brent cerró el 3-dic en 92,94 USD/b (-2,5%) y el WTI en 84,36 USD/b (-3%), al compensar el aumento de inventarios y la producción récord en EE.UU. el riesgo por los ataques a petroleros en Ormuz; un crudo más barato alivia presión inflacionaria y es relativamente favorable para el NQ.",
+  "catalizador": "",
   "sources": [
-    "CNBC 02:32 ET - Oil extends decline as rising US supply offsets Middle East disruptions",
-    "Bloomberg 10:06 ET - US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss",
-    "CNBC 08:30 ET - November jobs report release",
-    "CNBC 03/12 - Iran threatens to retaliate regionwide if its energy sites are hit"
+    "CNBC 03-dic",
+    "CNBC 02-dic",
+    "Bloomberg 03-dic"
   ],
-  "as_of": "2026-12-04T19:04:59Z"
+  "as_of": "2026-12-04T20:06:01Z"
 }

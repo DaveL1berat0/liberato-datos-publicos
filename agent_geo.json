@@ -1,12 +1,11 @@
 {
-  "geopolitica": "Iran amenaza con atacar infraestructura energetica de toda la region si EE.UU. o Israel golpean sus instalaciones, manteniendo elevada la prima de riesgo geopolitico en Oriente Medio y presionando levemente el apetito por riesgo que afecta al NQ (CNBC, 03/12).",
-  "petroleo": "El Brent cae a 92,15 USD/barril (-0,85%) y el WTI a 83,72 USD/barril (-0,76%) en la madrugada del 04/12, por el aumento de inventarios de crudo en EE.UU. que compensa el temor a disrupciones en Oriente Medio, un retroceso que alivia presion inflacionaria y es marginalmente favorable para el NQ (CNBC, 04/12 02:32 ET).",
-  "catalizador": "Los futuros del Nasdaq-100 caen con fuerza (entre -1,8% y -2,6% segun el horario) tras un reporte del WSJ de que OpenAI cerro noviembre con ingresos anualizados de ~50.000 millones de USD, cerca de 20% por debajo de su objetivo interno del cuarto trimestre, golpeando a todo el complejo de IA y semiconductores justo antes del dato de nomina no agricola (CNBC/Yahoo Finance, 04/12 05:42-08:54 ET).",
+  "geopolitica": "El Congreso de EE.UU. se acerca a aprobar restricciones mas duras a la exportacion de chips de IA a China (AI Overwatch Act, Chip Security Act y Match Act) adjuntas al proyecto de ley de defensa, lo que presiona a la baja a semiconductores y tecnologia dentro del NQ.",
+  "petroleo": "El Brent cae 0.85% a 92.15 USD/barril y el WTI baja 0.76% a 83.72 USD/barril, por el aumento de inventarios e inventarios de combustible en EE.UU. que compensa las tensiones Iran-EE.UU., un lastre leve para el sentimiento de riesgo que pesa sobre el NQ.",
+  "catalizador": "Los futuros del Nasdaq caen hasta 2.6% en premarket tras un reporte del WSJ que indica que OpenAI cerro noviembre con ingresos anualizados de unos 50,000 millones de USD, cerca de 20% por debajo de su meta interna del cuarto trimestre, hundiendo a neoclouds y chips (ARM, AMD, NVIDIA) y arrastrando al NQ.",
   "sources": [
-    "CNBC 03/12",
-    "CNBC 04/12 02:32 ET",
-    "Yahoo Finance 04/12 05:42 ET",
-    "CNBC 04/12 08:54 ET"
+    "Bloomberg hoy 04-dic (premarket)",
+    "Reuters/Bloomberg 02:32 ET",
+    "CNBC hoy 04-dic (premarket)"
   ],
-  "as_of": "2026-12-04T12:39:22Z"
+  "as_of": "2026-12-04T13:06:07Z"
 }

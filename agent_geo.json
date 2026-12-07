@@ -1,11 +1,13 @@
 {
-  "geopolitica": "El Departamento de Justicia de EE.UU. envio citaciones a Nvidia por una investigacion de presunto contrabando de chips de IA hacia China (via Super Micro Computer y el socio Megaspeed), lo que mantiene presion regulatoria sobre semiconductores y es un riesgo latente para el NQ en la apertura.",
-  "petroleo": "El Brent cerro el 3-dic en 92.94 USD/barril (-2.5%) y el WTI en 84.36 USD (-3%), por produccion record de EE.UU. e inventarios en alza que superaron el temor por ataques a petroleros en el Golfo; una caida del crudo de esa magnitud suele aliviar presion inflacionaria y es marginalmente positiva para el NQ.",
-  "catalizador": "La Fed (bajo el presidente Kevin Warsh) decide tasas el miercoles 9-dic con el mercado descontando una probable subida de 25 pb, lo que convierte a esta semana en el principal catalizador de volatilidad para el NQ antes de la apertura de hoy.",
+  "geopolitica": "Ataques a petroleros cerca de Fujairah (EAU) durante el fin de semana mantienen elevada la tensión geopolítica en el Golfo, un foco de riesgo que puede pesar sobre el apetito por activos de riesgo como el NQ.",
+  "petroleo": "El Brent cotiza hoy en torno a 92-93 USD/barril (+0.8%-1.5%) y el WTI cerca de 84 USD, impulsados por los ataques a petroleros cerca de Fujairah que compensan los temores de superávit de oferta; un crudo más caro presiona márgenes corporativos y el sentimiento de riesgo para el NQ.",
+  "catalizador": "La Fed inicia su reunión del FOMC el 8-9 de diciembre (decisión miércoles 2:00pm ET) tras el sorpresivo dato de nóminas de noviembre (-6K vs +90K esperado) difundido el viernes, lo que añade incertidumbre sobre la trayectoria de tasas y puede generar volatilidad intradía en el NQ.",
   "sources": [
-    "Reuters 02-dic-2026 (citaciones DOJ a Nvidia)",
-    "Reuters 03-dic-2026 (cierre Brent/WTI)",
-    "Federal Reserve calendar / portfolio-adviser 2026 (reunion FOMC 9-dic)"
+    "Invezz 07-dic (oil price today: Brent rises as UAE tanker attacks offset supply glut fears)",
+    "Arbiterz 07-dic (Oil Prices Today: Brent Rises to 92.68, WTI Hits 84.06)",
+    "Investing.com 07:15 ET (premarket movers, Nasdaq 100 futures -0.52%)",
+    "InvestingLive 04-dic (US November non-farm payrolls -6K vs +90K expected)",
+    "Federal Reserve FOMC calendar (meeting Dec 8-9 2026, decision Wed 2:00pm ET)"
   ],
-  "as_of": "2026-12-07T12:39:17Z"
+  "as_of": "2026-12-07T13:07:21Z"
 }

@@ -1,11 +1,11 @@
 {
-  "geopolitica": "La tensión en Oriente Medio persiste por el conflicto con Irán y ataques a petroleros en el Estrecho de Ormuz, manteniendo un sesgo latente de aversión al riesgo que podría presionar al NQ si la situación escala.",
-  "petroleo": "El Brent cayó a unos 91,60 USD/barril y el WTI a unos 83,10 USD/barril, tercera sesión consecutiva a la baja por preocupaciones de exceso de oferta y un dato de empleo de EE.UU. más débil de lo esperado, lo que reduce la presión inflacionaria sobre el NQ.",
-  "catalizador": "Los futuros del Nasdaq 100 operan en baja (en torno a -0,5%) de cara a la decisión de la Fed del miércoles, la primera gran prueba bajo el nuevo presidente Kevin Warsh, generando cautela intradía en el NQ tras el fuerte selloff tecnológico del viernes.",
+  "geopolitica": "Ataques a varios petroleros frente a Fujairah (EAU) y un ataque huti a una torre en Riad el domingo agravan la tension en el Golfo Persico, lo que puede presionar al NQ via aversion al riesgo (Bloomberg, domingo 06-dic).",
+  "petroleo": "El Brent repunta hacia 93 USD/barril tras los ataques a petroleros en Fujairah, luego de haber tocado 91,60 USD (WTI 83,10 USD) por preocupacion de exceso de oferta; la volatilidad del crudo añade presion inflacionaria y bajista al NQ (CNBC, 07-dic, 00:24 GMT / 19:24 ET).",
+  "catalizador": "Los futuros del Nasdaq 100 caen 0,52% antes de la decision de la Fed del miercoles 9-dic, tras un sorpresivo descenso de 6.000 nominas no agricolas en noviembre que elevo a ~96% la probabilidad de una suba de 25 pb segun CME FedWatch, generando cautela en el NQ previo a la apertura (CNBC, 07-dic).",
   "sources": [
-    "Reuters 19:24 ET",
-    "CNBC 06-dic",
-    "Yahoo Finance 07-dic"
+    "CNBC 07-dic (00:24 GMT / 19:24 ET)",
+    "Bloomberg 06-dic (domingo)",
+    "CNBC 07-dic"
   ],
-  "as_of": "2026-12-07T11:06:33Z"
+  "as_of": "2026-12-07T11:39:21Z"
 }

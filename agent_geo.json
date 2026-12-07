@@ -1,12 +1,11 @@
 {
-  "geopolitica": "Tensión extrema en el Estrecho de Ormuz: EE.UU. inutilizó el petrolero Fogas que intentaba romper el bloqueo naval a Irán mientras las negociaciones siguen estancadas, lo que mantiene un sesgo de aversión al riesgo que puede presionar al NQ en la apertura.",
-  "petroleo": "Brent sube 1.67% a 93.03 USD/b y WTI 1.77% a 84.37 USD/b por el recrudecimiento del conflicto en Ormuz, un repunte del crudo que históricamente resta apetito por riesgo al NQ.",
-  "catalizador": "La Fed inicia su reunión de dos días el 8 de diciembre con decisión el miércoles 9, con el mercado descontando casi con certeza un alza de 25 pb, lo que mantiene la cautela en el NQ; a esto se suma la ruptura de la fusión Tesla-SpaceX y la caída de Nvidia (-5%), que pesan sobre el sentimiento tecnológico.",
+  "geopolitica": "Ataques a buques tanque cerca de Fujairah (EAU) desde el viernes, con al menos tres barcos alcanzados, amenazan la ruta alternativa de exportacion petrolera del Golfo y reavivan el riesgo de escalada en Oriente Medio, un factor de aversion al riesgo para el NQ.",
+  "petroleo": "Brent sube cerca de 1% hacia 93-94 USD/barril y WTI ronda 84 USD tras los ataques a tanques cerca de Fujairah/Hormuz, lo que presiona el sentimiento de riesgo y puede pesar sobre el NQ si el crudo extiende el rally.",
+  "catalizador": "La Fed se reune el 8-9 de diciembre con decision de tasas el miercoles a las 14:00 ET; los rendimientos del Tesoro se mantienen estables previo a la decision y a una subasta de 119,000 millones de dolares, dejando al NQ a la espera de la guia de Powell.",
   "sources": [
-    "CNBC 21:47 ET (06-dic) - US disabled tanker trying to run Iran blockade",
-    "CNBC 06-dic - Stock market today live updates (oil/futures levels)",
-    "Bloomberg 07-dic - Iran-linked gas tankers struck in Gulf of Oman",
-    "CNBC 04-dic - Fed meeting outlook Dec 8-9 2026"
+    "CNBC 07-dic-2026 (oil rises 1% as tanker attacks add to supply concerns)",
+    "Bloomberg 07-dic-2026 (attacks on tankers near Fujairah a threat to oil shuttling trade)",
+    "CNBC 07-dic-2026 (treasury yields hold steady ahead of Fed decision)"
   ],
-  "as_of": "2026-12-07T15:38:38Z"
+  "as_of": "2026-12-07T16:06:25Z"
 }

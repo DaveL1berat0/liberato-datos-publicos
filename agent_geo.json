@@ -1,11 +1,14 @@
 {
-  "geopolitica": "Nuevos ataques a petroleros frente a Fujairah (EAU) y amenaza del jefe de las fuerzas armadas iranies, Ali Abdollahi, de atacar terminales petroleras de Oriente Medio si Iran sufre ataques a sus instalaciones energeticas, elevan la aversion al riesgo y presionan al NQ a la baja.",
-  "petroleo": "Brent sube cerca de 1.4% hacia los 93 USD/barril y WTI avanza cerca de 1.5% hacia los 84 USD/barril tras los ataques a petroleros cerca del Estrecho de Ormuz, lo que encarece insumos y pesa sobre el sentimiento de riesgo del NQ.",
-  "catalizador": "Los futuros del Nasdaq 100 recortan una caida inicial de 1.1% a cerca de 0.6% tras el desplome de 2.4% del Nasdaq Composite el viernes por un reporte de ingresos de OpenAI por debajo de lo esperado y una caida inesperada en la nomina no agricola de noviembre; la Fed decide tasas el miercoles 9-dic con un alza de 25pb descontada en 94.7% segun LSEG.",
+  "geopolitica": "Iran reporta nuevos petroleros incendiados por minas en el Estrecho de Ormuz y hutíes atacan infraestructura energética saudí, mientras EE.UU. (Tesoro) y la UE amplían sanciones a Iran y Rusia, lo que eleva la prima de riesgo geopolítico y presiona el apetito por riesgo del NQ en la apertura.",
+  "petroleo": "Brent sube cerca de 1.5% hacia 93 USD/barril y WTI hacia 84 USD/barril por los nuevos ataques a buques en Asia Occidental e infraestructura saudí; el repunte del crudo añade presión bajista al NQ vía el canal de costos/inflación.",
+  "catalizador": "Futuros del Nasdaq caen cerca de 1% en la premarket de hoy ante la expectativa de una probable subida de tasas de la Fed en la reunión del 9 de diciembre y tras romperse las conversaciones de fusión Tesla-SpaceX, sumando presión bajista previa a la apertura de las 9:30 ET.",
   "sources": [
-    "fxbrokertrust (Asian Stocks Pare AI Selloff Losses; Oil Rises on Fujairah Attack), 07-Dic-2026",
-    "Arbiterz / OneValor (precios de crudo Brent/WTI), 07-Dic-2026",
-    "investinglive / Bloomberg Markets Wrap via Swissinfo (futuros Nasdaq, nomina de noviembre, FOMC), 07-Dic-2026"
+    "Arab News/Manila Times 07/12/2026 (hora no confirmada) - Iran: tanqueros en llamas por minas en Ormuz",
+    "Free Press Journal 07/12/2026 ~10:30 hora local (no confirmado en ET) - Brent +1.5% a 92.99 USD por ataques a buques en Asia Occidental e infraestructura saudi",
+    "stl.news 07/12/2026 06:30 ET y 07:30 ET - Stock Market Today Update: Nasdaq futures -1.04%, S&P 500 -0.39%, Dow +0.06%",
+    "Benzinga 07/12/2026 (hora no confirmada) - A Peek Into The Markets: FOMC Minutes In Focus",
+    "Consilium UE 04/12/2026 (hora no confirmada) - Nuevas sanciones de la UE a Rusia por ataques a civiles en Ucrania",
+    "CNBC (fecha de origen 24/11/2026, continuacion reportada hasta 07/12/2026) - Treasury amplia sanciones a Iran tras ataques a tanqueros en Ormuz"
   ],
-  "as_of": "2026-12-07T14:05:59Z"
+  "as_of": "2026-12-07T14:40:21Z"
 }

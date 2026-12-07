@@ -1,11 +1,11 @@
 {
-  "geopolitica": "Escalada militar en Oriente Medio: al menos tres petroleros atacados cerca de Fujairah (EAU) desde el viernes y CENTCOM atacó un buque frente al golfo de Omán, lo que aumenta la aversión al riesgo y presiona a la baja al NQ.",
-  "petroleo": "El Brent sube a unos 93,03 USD/barril (+1,67%) y el WTI a 84,37 USD tras rebotar de tres sesiones de caídas, impulsado por la prima de riesgo de los ataques a petroleros cerca de Fujairah, lo que encarece insumos y pesa sobre el sentimiento de riesgo del NQ.",
-  "catalizador": "Los rendimientos del Treasury se mantienen estables previo a la decision de la Fed del miercoles y a una subasta de 119.000 millones USD, limitando movimientos bruscos en el NQ mientras el mercado espera el catalizador clave de la semana.",
+  "geopolitica": "El Departamento de Justicia de EE.UU. envio citaciones a Nvidia por una investigacion de presunto contrabando de chips de IA hacia China (via Super Micro Computer y el socio Megaspeed), lo que mantiene presion regulatoria sobre semiconductores y es un riesgo latente para el NQ en la apertura.",
+  "petroleo": "El Brent cerro el 3-dic en 92.94 USD/barril (-2.5%) y el WTI en 84.36 USD (-3%), por produccion record de EE.UU. e inventarios en alza que superaron el temor por ataques a petroleros en el Golfo; una caida del crudo de esa magnitud suele aliviar presion inflacionaria y es marginalmente positiva para el NQ.",
+  "catalizador": "La Fed (bajo el presidente Kevin Warsh) decide tasas el miercoles 9-dic con el mercado descontando una probable subida de 25 pb, lo que convierte a esta semana en el principal catalizador de volatilidad para el NQ antes de la apertura de hoy.",
   "sources": [
-    "Bloomberg 23:57 ET (tanker attacks Fujairah)",
-    "CNBC 07:06 ET (oil prices WTI/Brent)",
-    "CNBC 07:06 ET (Treasury yields ahead of Fed)"
+    "Reuters 02-dic-2026 (citaciones DOJ a Nvidia)",
+    "Reuters 03-dic-2026 (cierre Brent/WTI)",
+    "Federal Reserve calendar / portfolio-adviser 2026 (reunion FOMC 9-dic)"
   ],
-  "as_of": "2026-12-07T12:06:09Z"
+  "as_of": "2026-12-07T12:39:17Z"
 }

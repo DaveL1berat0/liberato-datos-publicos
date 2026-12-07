@@ -1,13 +1,11 @@
 {
-  "geopolitica": "El testimonio del CEO de Nvidia, Jensen Huang, ante el Senado de EE.UU. sobre controles de exportacion de chips a China reavivo el temor a nuevas restricciones regulatorias y presiono a las acciones de semiconductores (Nvidia cayo cerca de 2.5% tras la audiencia), lo que anade presion bajista al NQ por su alta exposicion tecnologica.",
-  "petroleo": "El Brent sube cerca de 1.4-1.5% hasta zona de 93 USD/barril y el WTI ronda 84 USD/barril tras reportes de nuevos ataques a buques cisterna e infraestructura petrolera en el Golfo/Estrecho de Ormuz atribuidos a Iran, lo que eleva el costo de la energia y puede pesar sobre el sentimiento de riesgo que mueve al NQ.",
-  "catalizador": "El mercado se enfoca en la decision de tasas de la Fed del miercoles, tras el debil informe de empleo de noviembre conocido el viernes que gatillo una fuerte venta en tecnologia y chips (Nasdaq Composite -2.37%), dejando a los futuros del NQ mixtos y debiles en la apertura de hoy.",
+  "geopolitica": "Nuevos ataques a petroleros frente a Fujairah (EAU) y amenaza del jefe de las fuerzas armadas iranies, Ali Abdollahi, de atacar terminales petroleras de Oriente Medio si Iran sufre ataques a sus instalaciones energeticas, elevan la aversion al riesgo y presionan al NQ a la baja.",
+  "petroleo": "Brent sube cerca de 1.4% hacia los 93 USD/barril y WTI avanza cerca de 1.5% hacia los 84 USD/barril tras los ataques a petroleros cerca del Estrecho de Ormuz, lo que encarece insumos y pesa sobre el sentimiento de riesgo del NQ.",
+  "catalizador": "Los futuros del Nasdaq 100 recortan una caida inicial de 1.1% a cerca de 0.6% tras el desplome de 2.4% del Nasdaq Composite el viernes por un reporte de ingresos de OpenAI por debajo de lo esperado y una caida inesperada en la nomina no agricola de noviembre; la Fed decide tasas el miercoles 9-dic con un alza de 25pb descontada en 94.7% segun LSEG.",
   "sources": [
-    "STL News 06:30 ET",
-    "Yahoo Finance (premarket, hoy)",
-    "InvestingLive Asia-Pacific market wrap",
-    "Free Press Journal",
-    "CBS Austin/AP (testimonio Jensen Huang ante el Senado)"
+    "fxbrokertrust (Asian Stocks Pare AI Selloff Losses; Oil Rises on Fujairah Attack), 07-Dic-2026",
+    "Arbiterz / OneValor (precios de crudo Brent/WTI), 07-Dic-2026",
+    "investinglive / Bloomberg Markets Wrap via Swissinfo (futuros Nasdaq, nomina de noviembre, FOMC), 07-Dic-2026"
   ],
-  "as_of": "2026-12-07T13:38:55Z"
+  "as_of": "2026-12-07T14:05:59Z"
 }

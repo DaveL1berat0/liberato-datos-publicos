@@ -1,13 +1,13 @@
 {
-  "geopolitica": "Ataques a petroleros cerca de Fujairah (EAU) durante el fin de semana mantienen elevada la tensión geopolítica en el Golfo, un foco de riesgo que puede pesar sobre el apetito por activos de riesgo como el NQ.",
-  "petroleo": "El Brent cotiza hoy en torno a 92-93 USD/barril (+0.8%-1.5%) y el WTI cerca de 84 USD, impulsados por los ataques a petroleros cerca de Fujairah que compensan los temores de superávit de oferta; un crudo más caro presiona márgenes corporativos y el sentimiento de riesgo para el NQ.",
-  "catalizador": "La Fed inicia su reunión del FOMC el 8-9 de diciembre (decisión miércoles 2:00pm ET) tras el sorpresivo dato de nóminas de noviembre (-6K vs +90K esperado) difundido el viernes, lo que añade incertidumbre sobre la trayectoria de tasas y puede generar volatilidad intradía en el NQ.",
+  "geopolitica": "El testimonio del CEO de Nvidia, Jensen Huang, ante el Senado de EE.UU. sobre controles de exportacion de chips a China reavivo el temor a nuevas restricciones regulatorias y presiono a las acciones de semiconductores (Nvidia cayo cerca de 2.5% tras la audiencia), lo que anade presion bajista al NQ por su alta exposicion tecnologica.",
+  "petroleo": "El Brent sube cerca de 1.4-1.5% hasta zona de 93 USD/barril y el WTI ronda 84 USD/barril tras reportes de nuevos ataques a buques cisterna e infraestructura petrolera en el Golfo/Estrecho de Ormuz atribuidos a Iran, lo que eleva el costo de la energia y puede pesar sobre el sentimiento de riesgo que mueve al NQ.",
+  "catalizador": "El mercado se enfoca en la decision de tasas de la Fed del miercoles, tras el debil informe de empleo de noviembre conocido el viernes que gatillo una fuerte venta en tecnologia y chips (Nasdaq Composite -2.37%), dejando a los futuros del NQ mixtos y debiles en la apertura de hoy.",
   "sources": [
-    "Invezz 07-dic (oil price today: Brent rises as UAE tanker attacks offset supply glut fears)",
-    "Arbiterz 07-dic (Oil Prices Today: Brent Rises to 92.68, WTI Hits 84.06)",
-    "Investing.com 07:15 ET (premarket movers, Nasdaq 100 futures -0.52%)",
-    "InvestingLive 04-dic (US November non-farm payrolls -6K vs +90K expected)",
-    "Federal Reserve FOMC calendar (meeting Dec 8-9 2026, decision Wed 2:00pm ET)"
+    "STL News 06:30 ET",
+    "Yahoo Finance (premarket, hoy)",
+    "InvestingLive Asia-Pacific market wrap",
+    "Free Press Journal",
+    "CBS Austin/AP (testimonio Jensen Huang ante el Senado)"
   ],
-  "as_of": "2026-12-07T13:07:21Z"
+  "as_of": "2026-12-07T13:38:55Z"
 }

@@ -1,14 +1,12 @@
 {
-  "geopolitica": "Iran reporta nuevos petroleros incendiados por minas en el Estrecho de Ormuz y hutíes atacan infraestructura energética saudí, mientras EE.UU. (Tesoro) y la UE amplían sanciones a Iran y Rusia, lo que eleva la prima de riesgo geopolítico y presiona el apetito por riesgo del NQ en la apertura.",
-  "petroleo": "Brent sube cerca de 1.5% hacia 93 USD/barril y WTI hacia 84 USD/barril por los nuevos ataques a buques en Asia Occidental e infraestructura saudí; el repunte del crudo añade presión bajista al NQ vía el canal de costos/inflación.",
-  "catalizador": "Futuros del Nasdaq caen cerca de 1% en la premarket de hoy ante la expectativa de una probable subida de tasas de la Fed en la reunión del 9 de diciembre y tras romperse las conversaciones de fusión Tesla-SpaceX, sumando presión bajista previa a la apertura de las 9:30 ET.",
+  "geopolitica": "Nvidia y Jensen Huang siguen bajo investigacion del DOJ y escrutinio del Congreso por posible desvio de chips a China, mientras Trump reitera amenazas de aranceles de hasta 300% a fabricantes sin plantas en EEUU, presionando a los semiconductores y lastrando al NQ (CNBC, 2-6 dic).",
+  "petroleo": "El Brent cotiza en torno a 93.7 USD (+1%) y el WTI cerca de 83.9 USD (+1%) este lunes, impulsados por nuevos ataques a petroleros cerca del Estrecho de Ormuz/Fujairah y el bloqueo naval de EEUU a Iran con las negociaciones estancadas, lo que eleva la prima de riesgo y puede frenar el apetito por activos de riesgo como el NQ (CNBC, 07-dic).",
+  "catalizador": "La Fed se reune el 8-9 de diciembre con el mercado descontando ~95% de probabilidad de una subida de 25 pb (a 4.00%-4.25%) bajo el nuevo presidente Kevin Warsh, un giro hawkish que mantiene a las tecnologicas y al NQ bajo presion antes de la decision del miercoles (CNBC, 04-07 dic).",
   "sources": [
-    "Arab News/Manila Times 07/12/2026 (hora no confirmada) - Iran: tanqueros en llamas por minas en Ormuz",
-    "Free Press Journal 07/12/2026 ~10:30 hora local (no confirmado en ET) - Brent +1.5% a 92.99 USD por ataques a buques en Asia Occidental e infraestructura saudi",
-    "stl.news 07/12/2026 06:30 ET y 07:30 ET - Stock Market Today Update: Nasdaq futures -1.04%, S&P 500 -0.39%, Dow +0.06%",
-    "Benzinga 07/12/2026 (hora no confirmada) - A Peek Into The Markets: FOMC Minutes In Focus",
-    "Consilium UE 04/12/2026 (hora no confirmada) - Nuevas sanciones de la UE a Rusia por ataques a civiles en Ucrania",
-    "CNBC (fecha de origen 24/11/2026, continuacion reportada hasta 07/12/2026) - Treasury amplia sanciones a Iran tras ataques a tanqueros en Ormuz"
+    "CNBC 07-dic - wti-brent-oil-prices",
+    "CNBC 07-dic - iran-trump-war-hormuz-oil",
+    "CNBC 06-dic - stock-market-today-live-updates",
+    "CNBC 04-dic - stock-market-next-week-outlook-for-dec-7-11-2026"
   ],
-  "as_of": "2026-12-07T14:40:21Z"
+  "as_of": "2026-12-07T15:05:53Z"
 }

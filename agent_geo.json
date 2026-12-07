@@ -1,11 +1,11 @@
 {
-  "geopolitica": "Ataques a varios petroleros frente a Fujairah (EAU) y un ataque huti a una torre en Riad el domingo agravan la tension en el Golfo Persico, lo que puede presionar al NQ via aversion al riesgo (Bloomberg, domingo 06-dic).",
-  "petroleo": "El Brent repunta hacia 93 USD/barril tras los ataques a petroleros en Fujairah, luego de haber tocado 91,60 USD (WTI 83,10 USD) por preocupacion de exceso de oferta; la volatilidad del crudo añade presion inflacionaria y bajista al NQ (CNBC, 07-dic, 00:24 GMT / 19:24 ET).",
-  "catalizador": "Los futuros del Nasdaq 100 caen 0,52% antes de la decision de la Fed del miercoles 9-dic, tras un sorpresivo descenso de 6.000 nominas no agricolas en noviembre que elevo a ~96% la probabilidad de una suba de 25 pb segun CME FedWatch, generando cautela en el NQ previo a la apertura (CNBC, 07-dic).",
+  "geopolitica": "Escalada militar en Oriente Medio: al menos tres petroleros atacados cerca de Fujairah (EAU) desde el viernes y CENTCOM atacó un buque frente al golfo de Omán, lo que aumenta la aversión al riesgo y presiona a la baja al NQ.",
+  "petroleo": "El Brent sube a unos 93,03 USD/barril (+1,67%) y el WTI a 84,37 USD tras rebotar de tres sesiones de caídas, impulsado por la prima de riesgo de los ataques a petroleros cerca de Fujairah, lo que encarece insumos y pesa sobre el sentimiento de riesgo del NQ.",
+  "catalizador": "Los rendimientos del Treasury se mantienen estables previo a la decision de la Fed del miercoles y a una subasta de 119.000 millones USD, limitando movimientos bruscos en el NQ mientras el mercado espera el catalizador clave de la semana.",
   "sources": [
-    "CNBC 07-dic (00:24 GMT / 19:24 ET)",
-    "Bloomberg 06-dic (domingo)",
-    "CNBC 07-dic"
+    "Bloomberg 23:57 ET (tanker attacks Fujairah)",
+    "CNBC 07:06 ET (oil prices WTI/Brent)",
+    "CNBC 07:06 ET (Treasury yields ahead of Fed)"
   ],
-  "as_of": "2026-12-07T11:39:21Z"
+  "as_of": "2026-12-07T12:06:09Z"
 }

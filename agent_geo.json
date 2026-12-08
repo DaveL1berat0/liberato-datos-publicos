@@ -1,10 +1,10 @@
 {
   "geopolitica": "",
-  "petroleo": "El Brent cae por cuarta sesión consecutiva a unos $89.34 (-0.61%) y el WTI a unos $81.01, ya que el exceso de oferta global supera el riesgo geopolítico en el Estrecho de Hormuz, lo que alivia la presión inflacionaria y resulta ligeramente favorable para el NQ.",
-  "catalizador": "La Fed inicia hoy su reunión del FOMC (decisión miércoles 9-dic a las 14:00 ET) con cerca de 95% de probabilidad de una subida de 25pb según los futuros de fondos federales, mientras Nvidia y Micron rebotan en premarket tras dos sesiones de ventas en IA, lo que da soporte al NQ antes del anuncio.",
+  "petroleo": "El Brent cotiza cerca de 90 USD y el WTI en torno a 81-82 USD; las preocupaciones por un exceso de oferta de cara a 2027 superan el riesgo de disrupcion en el Estrecho de Ormuz, lo que reduce la prima de riesgo inflacionario y resulta en un viento favorable moderado para el NQ intradia (Quartz 08-dic).",
+  "catalizador": "La Fed inicio hoy su reunion de dos dias del FOMC, con la decision de tasas prevista para manana 9-dic a las 14:00 ET; el mercado descuenta un 96% de probabilidad de un alza de 25pb, y los futuros del Nasdaq-100 suben cerca de 0.70% en la premarket, generando apetito de riesgo cauteloso antes del anuncio (TradingView/Quartz 07:33 ET).",
   "sources": [
-    "Reuters (vía STOXX) 03:16 ET",
-    "TradingKey 05:06 ET"
+    "Quartz 08-dic (sin hora exacta)",
+    "TradingView/Quartz 07:33 ET"
   ],
-  "as_of": "2026-12-08T19:05:36Z"
+  "as_of": "2026-12-08T20:06:28Z"
 }

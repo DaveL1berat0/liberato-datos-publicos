@@ -1,12 +1,11 @@
 {
-  "geopolitica": "Las tensiones en el Estrecho de Ormuz por el conflicto Irán-EEUU mantienen elevada la prima de riesgo geopolítico sobre el crudo y el sentimiento de riesgo global, con un efecto bajista indirecto sobre el NQ (Business Recorder).",
-  "petroleo": "Brent cotiza en torno a 90-91 USD y WTI cerca de 82 USD, prácticamente sin cambios, ya que la tensión por Ormuz compensa el aumento de inventarios de crudo en EEUU, limitando la presión inflacionaria sobre el NQ (Business Recorder; Moomoo Capital Breakdown).",
-  "catalizador": "La Fed, bajo el presidente Kevin Warsh, anuncia hoy su decisión de tasas a las 14:00 ET con conferencia de prensa a las 14:30 ET; los futuros del Nasdaq-100 ya cotizaban a la baja (~-1%) antes de la apertura en la espera de la decisión, lo que apunta a alta volatilidad en el NQ durante la sesión (Moomoo Capital Breakdown; calendario FOMC de la Reserva Federal).",
+  "geopolitica": "",
+  "petroleo": "El Brent cotiza en torno a 90,5 USD/barril y el WTI cerca de 82 USD/barril, practicamente planos (Brent en torno a -0,2%), con el riesgo de interrupciones de envios en el Estrecho de Ormuz compensando el repunte de inventarios de crudo en EEUU (+2,23M barriles la semana pasada), por lo que el petroleo no aporta presion direccional adicional al NQ hoy.",
+  "catalizador": "La Fed anuncia su decision de tasas hoy a las 14:00 ET (rueda de prensa del presidente Warsh a las 14:30 ET), con el mercado descontando segun CME FedWatch una probabilidad cercana al 95% de una subida de 25 pb, por lo que se espera que el NQ opere en rango con bajo volumen hasta esa hora y luego una fuerte expansion de volatilidad.",
   "sources": [
-    "Business Recorder - Oil climbs on Hormuz shipping risks",
-    "Moomoo Capital Breakdown 09-dic-2026",
-    "SquawkNews Market Brief 09-dic-2026",
-    "Federal Reserve FOMC calendar - decision 14:00 ET / press conference 14:30 ET"
+    "Reuters (sesion 8-9 dic) - Brent/WTI y riesgo Estrecho de Ormuz vs inventarios EEUU",
+    "TipRanks 09 dic - decision Fed 14:00 ET, FedWatch ~95% prob. subida 25pb",
+    "Saxo Bank 09 dic - Market Quick Take: mercado espera subida de la Fed hoy"
   ],
-  "as_of": "2026-12-09T15:40:00Z"
+  "as_of": "2026-12-09T16:06:45Z"
 }

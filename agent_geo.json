@@ -1,12 +1,11 @@
 {
-  "geopolitica": "EE.UU. (Tesoro/OFAC) sancionó una red naviera que transportaba petróleo iraní pese al bloqueo naval en el Estrecho de Ormuz, lo que eleva el riesgo geopolítico y favorece cautela en activos de riesgo como el NQ.",
-  "petroleo": "WTI cotiza cerca de 83 USD/barril (+0.79) y Brent cerca de 91 USD/barril (+0.59) este miércoles, sostenidos por el riesgo de suministro en Ormuz a pesar de un fuerte aumento de inventarios en EE.UU. (EIA: crudo +2.4M barriles), lo que modera el apetito por riesgo en el NQ.",
-  "catalizador": "La Fed anuncia su decisión de tasas hoy a las 14:00 ET (rueda de prensa a las 14:30 ET), con el mercado descontando una subida de 25pb al rango 4.00%-4.25%; es el catalizador clave que puede disparar volatilidad en el NQ esta tarde.",
+  "geopolitica": "La tension Iran-EEUU se mantiene elevada tras una serie de ataques a petroleros en el Estrecho de Ormuz entre el 4 y el 6 de diciembre y la postura de Trump de dar por terminadas las negociaciones con Iran (Al Jazeera, 5-6 dic), un foco de riesgo geopolitico que de escalar podria presionar al NQ via mayor aversion al riesgo.",
+  "petroleo": "El Brent cae 0,3% a 90,5 USD y el WTI opera cerca de 82 USD hoy por un aumento mayor al esperado en inventarios de crudo y combustibles en EEUU (HDFC Sky, 9 dic), lo que relaja algo la narrativa inflacionaria y resulta marginalmente positivo para el NQ.",
+  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET, con el mercado (CME FedWatch) asignando ~95% de probabilidad a una subida de 25pb a 4,00%-4,25% (FinScans/Seeking Alpha, 9 dic), catalizador clave que ya tiene a los futuros del Nasdaq-100 operando cerca de -1% antes del anuncio.",
   "sources": [
-    "Al Jazeera 09-dic (sanciones Irán/Ormuz)",
-    "ABC News 09-dic (sanciones red petrolera iraní)",
-    "FXStreet 09-dic (WTI/Brent)",
-    "FedRateCalc 09-dic (FOMC 14:00 ET / conferencia 14:30 ET)"
+    "Al Jazeera 5-6 dic 2026 (ataques a petroleros en Ormuz)",
+    "HDFC Sky 9 dic 2026 (Brent/WTI)",
+    "FinScans / Seeking Alpha 9 dic 2026 (decision FOMC y futuros Nasdaq)"
   ],
-  "as_of": "2026-12-09T18:05:06Z"
+  "as_of": "2026-12-09T19:06:03Z"
 }

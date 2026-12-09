@@ -1,11 +1,10 @@
 {
-  "geopolitica": "La tension Iran-EEUU se mantiene elevada tras una serie de ataques a petroleros en el Estrecho de Ormuz entre el 4 y el 6 de diciembre y la postura de Trump de dar por terminadas las negociaciones con Iran (Al Jazeera, 5-6 dic), un foco de riesgo geopolitico que de escalar podria presionar al NQ via mayor aversion al riesgo.",
-  "petroleo": "El Brent cae 0,3% a 90,5 USD y el WTI opera cerca de 82 USD hoy por un aumento mayor al esperado en inventarios de crudo y combustibles en EEUU (HDFC Sky, 9 dic), lo que relaja algo la narrativa inflacionaria y resulta marginalmente positivo para el NQ.",
-  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET, con el mercado (CME FedWatch) asignando ~95% de probabilidad a una subida de 25pb a 4,00%-4,25% (FinScans/Seeking Alpha, 9 dic), catalizador clave que ya tiene a los futuros del Nasdaq-100 operando cerca de -1% antes del anuncio.",
+  "geopolitica": "",
+  "petroleo": "",
+  "catalizador": "La Fed subio su tasa 25pb a un rango de 4,00%-4,25% en voto unanime bajo el presidente Kevin Warsh y senalo dos alzas mas en 2027, lo que es hawkish y presiona al NQ a la baja tras el anuncio (CNBC, Reuters, 9 dic, decision ~14:00 ET).",
   "sources": [
-    "Al Jazeera 5-6 dic 2026 (ataques a petroleros en Ormuz)",
-    "HDFC Sky 9 dic 2026 (Brent/WTI)",
-    "FinScans / Seeking Alpha 9 dic 2026 (decision FOMC y futuros Nasdaq)"
+    "CNBC 2026-12-09 (Fed hikes rates and signals two more coming in 2027)",
+    "Reuters via Fidelity 2026-12-09 14:14 ET (Fed unanimously raises rates by a quarter-point)"
   ],
-  "as_of": "2026-12-09T19:06:03Z"
+  "as_of": "2026-12-09T20:06:02Z"
 }

@@ -1,12 +1,13 @@
 {
-  "geopolitica": "Tension persistente en el Estrecho de Hormuz: Al Jazeera (5 dic) reporto cinco petroleros en llamas segun la marina del IRGC, y UKMTO confirmo un nuevo ataque el 7 dic, con el JMIC calificando el riesgo de transito como 'severo'; mantiene la prima de riesgo geopolitico que presiona al NQ via energia y apetito de riesgo.",
-  "petroleo": "Brent cae 0.24% a 90.53 USD/barril y WTI -0.32% a 82.03 USD, segun Reuters (01:09 GMT / 20:09 ET del 8-dic), por aumento de inventarios de crudo y combustibles en EE.UU. (API) que compensa el riesgo de suministro en Hormuz; sesgo levemente positivo para el NQ al aliviar presion de costos.",
-  "catalizador": "Reunion de la Fed (FOMC) del 9-10 de diciembre bajo el presidente Kevin Warsh, con el mercado descontando un posible alza de 25 pb; decision programada para el 10-dic a las 14:00 ET, lo que mantiene a los futuros del NQ en rango cauteloso a la espera del resultado.",
+  "geopolitica": "Un misil huti impacto la Kingdom Tower en Riad (Arabia Saudita) y dejo 13 heridos, en medio de la escalada de la guerra Iran-EEUU y el endurecimiento de sanciones de EEUU al petroleo iraní, lo que eleva la aversion al riesgo y puede presionar al NQ a la baja en la apertura.",
+  "petroleo": "El Brent cae cerca de 0.3% a unos 90.5 USD/barril y el WTI ronda los 82 USD, lastrados por un aumento mayor al esperado en inventarios de crudo y combustibles en EEUU, aunque la escalada belica en Arabia Saudita limita las perdidas; un petroleo mas debil suele ser un alivio marginal para el NQ al reducir presion inflacionaria.",
+  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET (conferencia de prensa 14:30 ET), con el mercado asignando alta probabilidad a una subida de 25pb hasta 4.00%-4.25% tras el dato de nominas de noviembre sorpresivamente debil (-6,000); sera el principal catalizador intradia para el NQ.",
   "sources": [
-    "Al Jazeera 2026-12-05 (ataques a petroleros en Hormuz)",
-    "Reuters 20:09 ET (petroleo, inventarios EE.UU.)",
-    "UKMTO/JMIC 2026-12-07 (riesgo de transito severo en Hormuz)",
-    "Schwab Network/Stocktwits (preview FOMC 9-10 dic, Kevin Warsh)"
+    "CNBC 09/12/2026 (ataque huti a Kingdom Tower, Riad)",
+    "CBS News 09/12/2026 (13 heridos, Defensa Civil saudi)",
+    "HDFC Sky / datos API 09/12/2026 (Brent -0.3% ~90.5, WTI ~82)",
+    "Encuesta Reuters (30 nov-2 dic) sobre decision Fed",
+    "FOMC - decision programada 14:00 ET, conferencia 14:30 ET, 09/12/2026"
   ],
-  "as_of": "2026-12-09T14:05:23Z"
+  "as_of": "2026-12-09T14:40:24Z"
 }

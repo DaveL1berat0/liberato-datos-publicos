@@ -1,11 +1,12 @@
 {
   "geopolitica": "",
-  "petroleo": "El Brent cae ~0.3% a USD 90.5 y el WTI se ubica cerca de USD 82 tras un aumento mayor al esperado en los inventarios de crudo y combustibles en EEUU, presionando al NQ al reducir el temor inflacionario de corto plazo.",
-  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET, con el mercado descontando cerca de 95% de probabilidad de una subida de 25 pb a 4%-4.25%, lo que mantiene al NQ en modo cauteloso/volatil antes del anuncio.",
+  "petroleo": "El Brent cotiza cerca de USD 91/barril, firme (+1% vs. sesion previa) por tension geopolitica en el Golfo y ataques reportados a embarcaciones, pese a un aumento de inventarios API mayor al esperado, lo que sostiene presion de costos sobre el sentimiento de riesgo del NQ.",
+  "catalizador": "La Fed anuncia su decision de tasas hoy a las 14:00 ET con el mercado descontando ~95% de probabilidad de un alza de 25pb (a 4.00-4.25%) mientras Trump presiona publicamente por tasas mas bajas; los futuros del Nasdaq-100 caen cerca de 1.12% en premarket (05:31 ET) por la incertidumbre previa al anuncio.",
   "sources": [
-    "HDFC Sky 09-dic-2026 (Brent/WTI)",
-    "TipRanks/CNBC 09-dic-2026 premarket (futuros Fed)",
-    "Schwab Network - calendario FOMC 14:00 ET (decision programada)"
+    "Futunn 05:31 ET",
+    "Yahoo Finance (9 dic 2026)",
+    "Saxo Market Quick Take (9 dic 2026)",
+    "TipRanks (9 dic 2026)"
   ],
-  "as_of": "2026-12-09T11:06:21Z"
+  "as_of": "2026-12-09T11:39:36Z"
 }

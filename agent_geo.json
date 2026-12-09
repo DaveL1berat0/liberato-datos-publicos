@@ -1,11 +1,11 @@
 {
-  "geopolitica": "Irán mantiene ataques a petroleros en el estrecho de Ormuz y el golfo de Omán, escalada que eleva la prima de riesgo geopolítico y puede presionar el apetito por riesgo del NQ.",
-  "petroleo": "El WTI cotiza cerca de 82,15 USD/barril (-0,17%) y el Brent cerca de 90,47 USD/barril (-0,31%) en la sesión temprana de Nueva York, con la cautela previa a la Fed compensando el riesgo de Ormuz.",
-  "catalizador": "La Fed anuncia hoy su decisión de tasas a las 14:00 ET con conferencia del presidente Kevin Warsh a las 14:30 ET; el mercado descuenta ~95-100% de probabilidad de una subida de 25 pb, su primera alza como presidente, lo que puede disparar fuerte volatilidad en el NQ por la tarde.",
+  "geopolitica": "",
+  "petroleo": "El WTI cotiza en torno a 81,4 USD y el Brent en 89,7 USD, cerca de mínimos recientes por temores a un superávit de oferta global, aunque la tensión persistente en el Estrecho de Ormuz limita la caída, un trasfondo que resta presión inflacionaria y es moderadamente positivo para el NQ intradía.",
+  "catalizador": "La Fed anuncia su decisión de tasas hoy a las 14:00 ET (conferencia del presidente Warsh a las 14:30 ET), con el mercado descontando ~95% de probabilidad de una subida de 25 pb según CME FedWatch, lo que mantiene los futuros del Nasdaq-100 bajo presión (en torno a -1% en premarket) ante el riesgo de un tono más agresivo de lo esperado.",
   "sources": [
-    "gCaptain/Al Jazeera 07-dic (ataques a petroleros en Ormuz)",
-    "Benzinga 09-dic (sesión NY temprana, niveles de petróleo)",
-    "FXStreet/Kiplinger 09-dic (decisión Fed 14:00 ET, odds de hike)"
+    "OnlyValor/Investing.com 08-dic 11:16 ET",
+    "Federal Reserve 09-dic 14:00 ET",
+    "Benzinga/NBC 09-dic premarket"
   ],
-  "as_of": "2026-12-09T12:39:14Z"
+  "as_of": "2026-12-09T13:05:54Z"
 }

@@ -1,14 +1,12 @@
 {
-  "geopolitica": "Persiste tension en Oriente Medio tras los recientes ataques hutíes a refinerias de Aramco en Arabia Saudita (Jazan, 26 nov) y las sanciones de EE.UU. a la flota petrolera irani, aunque no hay un detonante geopolitico nuevo confirmado en las ultimas 2-3 horas que mueva al NQ hoy.",
-  "petroleo": "El Brent cotiza en torno a 90.5 USD/barril y el WTI cerca de 82 USD/barril, practicamente planos (Brent en torno a -0.2/-0.3%), con el riesgo de interrupciones de envios en el Estrecho de Ormuz compensando el repunte de inventarios de crudo en EE.UU., por lo que el petroleo no aporta presion direccional adicional al NQ hoy.",
-  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET (rueda de prensa del presidente Kevin Warsh a las 14:30 ET), con el mercado descontando segun CME FedWatch una probabilidad cercana al 95% de una subida de 25 pb; ademas Nvidia enfrenta hoy el plazo limite para presentar su 10-Q retrasado por debilidades de control interno, lo que ya presiono los futuros del Nasdaq cerca de 1% esta mañana, por lo que se espera bajo volumen hasta la decision y luego fuerte expansion de volatilidad en el NQ.",
+  "geopolitica": "EE.UU. (Tesoro/OFAC) sancionó una red naviera que transportaba petróleo iraní pese al bloqueo naval en el Estrecho de Ormuz, lo que eleva el riesgo geopolítico y favorece cautela en activos de riesgo como el NQ.",
+  "petroleo": "WTI cotiza cerca de 83 USD/barril (+0.79) y Brent cerca de 91 USD/barril (+0.59) este miércoles, sostenidos por el riesgo de suministro en Ormuz a pesar de un fuerte aumento de inventarios en EE.UU. (EIA: crudo +2.4M barriles), lo que modera el apetito por riesgo en el NQ.",
+  "catalizador": "La Fed anuncia su decisión de tasas hoy a las 14:00 ET (rueda de prensa a las 14:30 ET), con el mercado descontando una subida de 25pb al rango 4.00%-4.25%; es el catalizador clave que puede disparar volatilidad en el NQ esta tarde.",
   "sources": [
-    "Reuters (sesion 8-9 dic) - Brent/WTI y riesgo Estrecho de Ormuz vs inventarios EEUU",
-    "TipRanks 09 dic - decision Fed 14:00 ET, FedWatch ~95% prob. subida 25pb",
-    "Saxo Bank 09 dic - Market Quick Take: mercado espera subida de la Fed hoy",
-    "CNBC/Stocktwits - futuros Nasdaq caen ~1%, 09-dic-2026",
-    "Bloomberg Tax/247wallst - Nvidia retrasa 10-Q, 05-dic-2026",
-    "Al Jazeera - ataque a refineria Aramco en Jazan, 26-nov-2026"
+    "Al Jazeera 09-dic (sanciones Irán/Ormuz)",
+    "ABC News 09-dic (sanciones red petrolera iraní)",
+    "FXStreet 09-dic (WTI/Brent)",
+    "FedRateCalc 09-dic (FOMC 14:00 ET / conferencia 14:30 ET)"
   ],
-  "as_of": "2026-12-09T17:07:18Z"
+  "as_of": "2026-12-09T18:05:06Z"
 }

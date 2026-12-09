@@ -1,13 +1,13 @@
 {
-  "geopolitica": "Un misil huti impacto la Kingdom Tower en Riad (Arabia Saudita) y dejo 13 heridos, en medio de la escalada de la guerra Iran-EEUU y el endurecimiento de sanciones de EEUU al petroleo iraní, lo que eleva la aversion al riesgo y puede presionar al NQ a la baja en la apertura.",
-  "petroleo": "El Brent cae cerca de 0.3% a unos 90.5 USD/barril y el WTI ronda los 82 USD, lastrados por un aumento mayor al esperado en inventarios de crudo y combustibles en EEUU, aunque la escalada belica en Arabia Saudita limita las perdidas; un petroleo mas debil suele ser un alivio marginal para el NQ al reducir presion inflacionaria.",
-  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET (conferencia de prensa 14:30 ET), con el mercado asignando alta probabilidad a una subida de 25pb hasta 4.00%-4.25% tras el dato de nominas de noviembre sorpresivamente debil (-6,000); sera el principal catalizador intradia para el NQ.",
+  "geopolitica": "El Tesoro de EE.UU. (Bessent) amplio sanciones contra una red de transporte de petroleo iraní ligada a Rusia, en medio de la guerra EE.UU.-Israel-Iran y el bloqueo naval en el Estrecho de Ormuz, lo que sostiene un sesgo de aversion al riesgo que puede pesar sobre el NQ intradia.",
+  "petroleo": "Brent cae cerca de 0.3% a unos 90 USD y WTI ronda 82 USD tras un aumento mayor al esperado en los inventarios de crudo en EE.UU., lo que reduce presion inflacionaria y es marginalmente positivo para activos de riesgo como el NQ.",
+  "catalizador": "La Fed anuncia su decision de tasas hoy a las 14:00 ET con conferencia de prensa del presidente Kevin Warsh a las 14:30 ET; el mercado descuenta con alta probabilidad un alza de 25pb a 4.00%-4.25%, por lo que la guia sobre 2027 sera el principal motor de volatilidad del NQ en la tarde.",
   "sources": [
-    "CNBC 09/12/2026 (ataque huti a Kingdom Tower, Riad)",
-    "CBS News 09/12/2026 (13 heridos, Defensa Civil saudi)",
-    "HDFC Sky / datos API 09/12/2026 (Brent -0.3% ~90.5, WTI ~82)",
-    "Encuesta Reuters (30 nov-2 dic) sobre decision Fed",
-    "FOMC - decision programada 14:00 ET, conferencia 14:30 ET, 09/12/2026"
+    "Al Jazeera citando Reuters - sanciones Tesoro a Iran, 09 dic",
+    "HDFC Sky - precios de petroleo, 09 dic",
+    "OilPrice.com - Brent y Estrecho de Ormuz, 09 dic",
+    "NBC News/AOL - previa decision Fed, 09 dic",
+    "FOMC - decision 14:00 ET, conferencia Warsh 14:30 ET"
   ],
-  "as_of": "2026-12-09T14:40:24Z"
+  "as_of": "2026-12-09T15:05:23Z"
 }

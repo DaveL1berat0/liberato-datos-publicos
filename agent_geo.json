@@ -1,11 +1,11 @@
 {
-  "geopolitica": "",
-  "petroleo": "El WTI cotiza en torno a 81,4 USD y el Brent en 89,7 USD, cerca de mínimos recientes por temores a un superávit de oferta global, aunque la tensión persistente en el Estrecho de Ormuz limita la caída, un trasfondo que resta presión inflacionaria y es moderadamente positivo para el NQ intradía.",
-  "catalizador": "La Fed anuncia su decisión de tasas hoy a las 14:00 ET (conferencia del presidente Warsh a las 14:30 ET), con el mercado descontando ~95% de probabilidad de una subida de 25 pb según CME FedWatch, lo que mantiene los futuros del Nasdaq-100 bajo presión (en torno a -1% en premarket) ante el riesgo de un tono más agresivo de lo esperado.",
+  "geopolitica": "El Congreso de EEUU avanza el AI OVERWATCH Act y el MATCH Act para endurecer los controles de exportacion de chips de IA (Nvidia, equipos de ASML) hacia China, mientras Pekin rechaza lo que llama un 'telon de acero' tecnologico, presionando a las tecnologicas de mayor peso en el NQ.",
+  "petroleo": "El Brent cae 0.3% a 90.5 dolares y el WTI se ubica en 82 dolares por un aumento de inventarios en EEUU que reaviva temores de exceso de oferta, aunque el riesgo geopolitico en Oriente Medio sigue dando soporte a los precios.",
+  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1% antes de la decision de tasas de la Fed de hoy, con el mercado descontando una probabilidad muy alta de un ajuste de 25 pb, mientras semiconductoras como ASML, KLA y Applied Materials lastran el indice y se vigilan el filing retrasado de Nvidia y los resultados de Broadcom.",
   "sources": [
-    "OnlyValor/Investing.com 08-dic 11:16 ET",
-    "Federal Reserve 09-dic 14:00 ET",
-    "Benzinga/NBC 09-dic premarket"
+    "Wisevoter 2026-12-09 (Congress Advances Export Controls Blocking Nvidia and ASML Sales to China)",
+    "HDFC Sky 2026-12-09 (Brent crude oil price today December 9 2026)",
+    "FinScans 2026-12-09 (US Equity Futures Slip as AI Jitters Persist / Fed Rate Odds)"
   ],
-  "as_of": "2026-12-09T13:05:54Z"
+  "as_of": "2026-12-09T13:38:55Z"
 }

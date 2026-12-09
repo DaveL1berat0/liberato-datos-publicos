@@ -1,11 +1,12 @@
 {
-  "geopolitica": "El Congreso de EEUU avanza el AI OVERWATCH Act y el MATCH Act para endurecer los controles de exportacion de chips de IA (Nvidia, equipos de ASML) hacia China, mientras Pekin rechaza lo que llama un 'telon de acero' tecnologico, presionando a las tecnologicas de mayor peso en el NQ.",
-  "petroleo": "El Brent cae 0.3% a 90.5 dolares y el WTI se ubica en 82 dolares por un aumento de inventarios en EEUU que reaviva temores de exceso de oferta, aunque el riesgo geopolitico en Oriente Medio sigue dando soporte a los precios.",
-  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1% antes de la decision de tasas de la Fed de hoy, con el mercado descontando una probabilidad muy alta de un ajuste de 25 pb, mientras semiconductoras como ASML, KLA y Applied Materials lastran el indice y se vigilan el filing retrasado de Nvidia y los resultados de Broadcom.",
+  "geopolitica": "Tension persistente en el Estrecho de Hormuz: Al Jazeera (5 dic) reporto cinco petroleros en llamas segun la marina del IRGC, y UKMTO confirmo un nuevo ataque el 7 dic, con el JMIC calificando el riesgo de transito como 'severo'; mantiene la prima de riesgo geopolitico que presiona al NQ via energia y apetito de riesgo.",
+  "petroleo": "Brent cae 0.24% a 90.53 USD/barril y WTI -0.32% a 82.03 USD, segun Reuters (01:09 GMT / 20:09 ET del 8-dic), por aumento de inventarios de crudo y combustibles en EE.UU. (API) que compensa el riesgo de suministro en Hormuz; sesgo levemente positivo para el NQ al aliviar presion de costos.",
+  "catalizador": "Reunion de la Fed (FOMC) del 9-10 de diciembre bajo el presidente Kevin Warsh, con el mercado descontando un posible alza de 25 pb; decision programada para el 10-dic a las 14:00 ET, lo que mantiene a los futuros del NQ en rango cauteloso a la espera del resultado.",
   "sources": [
-    "Wisevoter 2026-12-09 (Congress Advances Export Controls Blocking Nvidia and ASML Sales to China)",
-    "HDFC Sky 2026-12-09 (Brent crude oil price today December 9 2026)",
-    "FinScans 2026-12-09 (US Equity Futures Slip as AI Jitters Persist / Fed Rate Odds)"
+    "Al Jazeera 2026-12-05 (ataques a petroleros en Hormuz)",
+    "Reuters 20:09 ET (petroleo, inventarios EE.UU.)",
+    "UKMTO/JMIC 2026-12-07 (riesgo de transito severo en Hormuz)",
+    "Schwab Network/Stocktwits (preview FOMC 9-10 dic, Kevin Warsh)"
   ],
-  "as_of": "2026-12-09T13:38:55Z"
+  "as_of": "2026-12-09T14:05:23Z"
 }

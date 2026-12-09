@@ -1,13 +1,11 @@
 {
-  "geopolitica": "EEUU amplió el 7-dic los controles de exportación de chips avanzados a Brasil e Indonesia para frenar el desvío a China (Taiwán evalúa alinearse) mientras continúa la guerra EEUU-Irán con más de 150 ataques a buques confirmados por la OMI en el Estrecho de Ormuz hasta el 2-dic, elevando la prima de riesgo geopolítico y la presión regulatoria sobre semis que pesan en el NQ.",
-  "petroleo": "Brent cotiza en torno a 89-90 USD y WTI en 81-82 USD (8-dic), cuarta sesión consecutiva a la baja porque los temores de exceso de oferta pesan más que las tensiones en el Estrecho de Ormuz, lo que suaviza la presión inflacionaria y es un viento de cola moderado para el NQ.",
-  "catalizador": "La Fed inicia hoy (8-dic) su reunión del FOMC con la decisión mañana 9-dic a las 14:00 ET; el mercado descuenta ~95-98% de probabilidad de una subida de 25pb a 4%-4.25% (CME FedWatch) tras la caída tecnológica del lunes (Nasdaq -1.49%), lo que mantiene a los futuros del NQ en modo de espera cauteloso.",
+  "geopolitica": "",
+  "petroleo": "El Brent cae ~0.3% a USD 90.5 y el WTI se ubica cerca de USD 82 tras un aumento mayor al esperado en los inventarios de crudo y combustibles en EEUU, presionando al NQ al reducir el temor inflacionario de corto plazo.",
+  "catalizador": "La Fed anuncia hoy su decision de tasas a las 14:00 ET, con el mercado descontando cerca de 95% de probabilidad de una subida de 25 pb a 4%-4.25%, lo que mantiene al NQ en modo cauteloso/volatil antes del anuncio.",
   "sources": [
-    "Dataconomy 07-dic-2026",
-    "Al Jazeera 04-dic-2026",
-    "TipRanks 08-dic-2026",
-    "Forbes Advisor 08-dic-2026",
-    "HDFC Sky 08-dic-2026"
+    "HDFC Sky 09-dic-2026 (Brent/WTI)",
+    "TipRanks/CNBC 09-dic-2026 premarket (futuros Fed)",
+    "Schwab Network - calendario FOMC 14:00 ET (decision programada)"
   ],
-  "as_of": "2026-12-08T21:05:23Z"
+  "as_of": "2026-12-09T11:06:21Z"
 }

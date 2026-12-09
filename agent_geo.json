@@ -1,12 +1,10 @@
 {
   "geopolitica": "",
-  "petroleo": "El Brent cotiza cerca de USD 91/barril, firme (+1% vs. sesion previa) por tension geopolitica en el Golfo y ataques reportados a embarcaciones, pese a un aumento de inventarios API mayor al esperado, lo que sostiene presion de costos sobre el sentimiento de riesgo del NQ.",
-  "catalizador": "La Fed anuncia su decision de tasas hoy a las 14:00 ET con el mercado descontando ~95% de probabilidad de un alza de 25pb (a 4.00-4.25%) mientras Trump presiona publicamente por tasas mas bajas; los futuros del Nasdaq-100 caen cerca de 1.12% en premarket (05:31 ET) por la incertidumbre previa al anuncio.",
+  "petroleo": "El Brent cayó 0.61% a 89.34 USD/barril, su cuarta sesión consecutiva en baja, al pesar más el temor a un exceso de oferta que el riesgo de envíos por el Estrecho de Ormuz, lo que resta presión inflacionaria y es levemente favorable para el NQ intradía.",
+  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 0.8% en premercado ante la decisión de tasas de la Fed de hoy y la conferencia de prensa del presidente Kevin Warsh, generando cautela y presión bajista inmediata sobre el NQ hasta conocerse el resultado.",
   "sources": [
-    "Futunn 05:31 ET",
-    "Yahoo Finance (9 dic 2026)",
-    "Saxo Market Quick Take (9 dic 2026)",
-    "TipRanks (9 dic 2026)"
+    "Reuters (via Investing.com) 20:15 ET",
+    "Yahoo Finance - Stock market today, Wed Dec 9"
   ],
-  "as_of": "2026-12-09T11:39:36Z"
+  "as_of": "2026-12-09T12:05:52Z"
 }

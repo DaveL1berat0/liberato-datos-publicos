@@ -1,13 +1,12 @@
 {
-  "geopolitica": "El Tesoro de EE.UU. (Bessent) amplio sanciones contra una red de transporte de petroleo iraní ligada a Rusia, en medio de la guerra EE.UU.-Israel-Iran y el bloqueo naval en el Estrecho de Ormuz, lo que sostiene un sesgo de aversion al riesgo que puede pesar sobre el NQ intradia.",
-  "petroleo": "Brent cae cerca de 0.3% a unos 90 USD y WTI ronda 82 USD tras un aumento mayor al esperado en los inventarios de crudo en EE.UU., lo que reduce presion inflacionaria y es marginalmente positivo para activos de riesgo como el NQ.",
-  "catalizador": "La Fed anuncia su decision de tasas hoy a las 14:00 ET con conferencia de prensa del presidente Kevin Warsh a las 14:30 ET; el mercado descuenta con alta probabilidad un alza de 25pb a 4.00%-4.25%, por lo que la guia sobre 2027 sera el principal motor de volatilidad del NQ en la tarde.",
+  "geopolitica": "Las tensiones en el Estrecho de Ormuz por el conflicto Irán-EEUU mantienen elevada la prima de riesgo geopolítico sobre el crudo y el sentimiento de riesgo global, con un efecto bajista indirecto sobre el NQ (Business Recorder).",
+  "petroleo": "Brent cotiza en torno a 90-91 USD y WTI cerca de 82 USD, prácticamente sin cambios, ya que la tensión por Ormuz compensa el aumento de inventarios de crudo en EEUU, limitando la presión inflacionaria sobre el NQ (Business Recorder; Moomoo Capital Breakdown).",
+  "catalizador": "La Fed, bajo el presidente Kevin Warsh, anuncia hoy su decisión de tasas a las 14:00 ET con conferencia de prensa a las 14:30 ET; los futuros del Nasdaq-100 ya cotizaban a la baja (~-1%) antes de la apertura en la espera de la decisión, lo que apunta a alta volatilidad en el NQ durante la sesión (Moomoo Capital Breakdown; calendario FOMC de la Reserva Federal).",
   "sources": [
-    "Al Jazeera citando Reuters - sanciones Tesoro a Iran, 09 dic",
-    "HDFC Sky - precios de petroleo, 09 dic",
-    "OilPrice.com - Brent y Estrecho de Ormuz, 09 dic",
-    "NBC News/AOL - previa decision Fed, 09 dic",
-    "FOMC - decision 14:00 ET, conferencia Warsh 14:30 ET"
+    "Business Recorder - Oil climbs on Hormuz shipping risks",
+    "Moomoo Capital Breakdown 09-dic-2026",
+    "SquawkNews Market Brief 09-dic-2026",
+    "Federal Reserve FOMC calendar - decision 14:00 ET / press conference 14:30 ET"
   ],
-  "as_of": "2026-12-09T15:05:23Z"
+  "as_of": "2026-12-09T15:40:00Z"
 }

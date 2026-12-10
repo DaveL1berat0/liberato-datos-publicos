@@ -1,12 +1,13 @@
 {
-  "geopolitica": "Los ataques casi diarios de Iran con misiles y drones contra petroleros cerca del Estrecho de Ormuz y el puerto de Fujairah mantienen elevada la prima de riesgo geopolitico, lo que puede presionar el apetito por riesgo del NQ intradia.",
-  "petroleo": "El Brent cotiza en torno a 90.5-90.8 USD/barril (practicamente plano) y el WTI cerca de 82 USD, ya que los ataques a petroleros en Oriente Medio compensan el aumento de inventarios y la produccion record en EE.UU., limitando el traspaso inflacionario que afectaria al NQ.",
-  "catalizador": "La Fed subio hoy su tasa 25 pb a 4.00%-4.25% (voto 12-0) y el presidente Kevin Warsh proyecto mas alzas para 2027 pese a la presion de Trump por recortarla, lo que llevo al Nasdaq y al S&P 500 a caer cerca de 0.7% en la tarde y presiona al NQ a la baja.",
+  "geopolitica": "Ataques con proyectiles a petroleros cerca de Fujairah (Golfo de Oman) desde el 5 de diciembre, el ultimo contra el buque indio Desh Viraat; TD Securities advierte una reprecificacion del riesgo geopolitico vinculado a Iran, con buques desviando transferencias ship-to-ship hacia Oman, lo que alimenta el sentimiento de aversion al riesgo que pesa sobre el NQ.",
+  "petroleo": "WTI cae a unos USD 81/barril y Brent se mantiene por debajo de USD 90 en la madrugada ET por pronosticos de superavit de oferta e inventarios en maximos en EEUU, a pesar del riesgo por los ataques a petroleros en el Golfo; un crudo mas barato alivia la presion inflacionaria y resulta marginalmente favorable para el NQ.",
+  "catalizador": "Futuros premercado caen (Dow -0.79%, S&P 500 -0.78%) mientras el mercado digiere la suba de tasas de la Fed del miercoles (el presidente Warsh señalo dos alzas mas en 2027) y espera el IPC de noviembre a las 8:30 ET, lo que mantiene al NQ en modo cauteloso antes del dato.",
   "sources": [
-    "Bloomberg 07:30 ET",
-    "OilPriceAPI 14:53 ET",
-    "Reuters 14:00 ET",
-    "Yahoo Finance 15:30 ET"
+    "Bloomberg 09-dic (tanker shuttling Fujairah)",
+    "FXStreet 01:38 ET (WTI falls near $81)",
+    "Oilprice/TD Securities 07-dic (tanker attacks risk premium)",
+    "Benzinga/TMGM premercado 10-dic (CPI preview, futures)",
+    "Reuters/CNBC 09-dic (Fed rate hike, Warsh)"
   ],
-  "as_of": "2026-12-09T21:06:06Z"
+  "as_of": "2026-12-10T11:05:23Z"
 }

@@ -1,11 +1,11 @@
 {
-  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifica hoy ante una audiencia clasificada del Comite de Inteligencia de la Camara de Representantes por sus vinculos con una presunta espia china y las investigaciones de la SEC, el DOJ y Comercio sobre controles de exportacion de chips a China, lo que mantiene la presion sobre el sector de semiconductores en el NQ (CNBC, 10 dic).",
-  "petroleo": "El Brent cotiza cerca de 89.94 dolares por barril (+0.28%) y el WTI en torno a 82.20 dolares esta mañana, sostenidos por el aumento de inventarios en EE.UU. y una oferta global amplia que compensan los riesgos de suministro en el Golfo Persico, un contexto que limita la presion inflacionaria sobre las acciones tecnologicas del NQ (OilPriceAPI, 06:56 ET).",
-  "catalizador": "El informe de IPC de noviembre, publicado hoy, mostro una inflacion anual sin cambios en 3.7% y desato una caida en el Dow mientras el Nasdaq retrocedia levemente, apenas un dia despues de la decision de tasas de la Fed del miercoles, lo que genera cautela de ultima hora antes de la apertura del NQ (Yahoo Finance, 10 dic).",
+  "geopolitica": "China advirtio represalias si EE.UU. avanza con nuevos controles a la exportacion de chips de IA incluidos en el proyecto de ley de defensa, lo que reaviva la tension tecnologica EEUU-China y presiona a los semiconductores dentro del NQ.",
+  "petroleo": "El Brent cae a unos USD 89.4 (minimo de mas de dos semanas) y el WTI a unos USD 81.7 por exceso de oferta en EE.UU. y un dolar mas fuerte tras la suba de tasas de la Fed, aunque los ataques a petroleros en el estrecho de Ormuz siguen dando soporte de fondo.",
+  "catalizador": "Los futuros del Nasdaq 100 llegaron a caer 2.1% y se estabilizaron cerca de -1% hacia las 03:01 ET tras conocerse que Nscale (vinculada a contratos con Anthropic) enfrenta una crisis de liquidez, reavivando el temor a una sobreinversion en infraestructura de IA.",
   "sources": [
+    "Bloomberg 03:01 ET",
     "CNBC 10 dic",
-    "Yahoo Finance 10 dic",
-    "OilPriceAPI 06:56 ET"
+    "Bloomberg 10 dic"
   ],
-  "as_of": "2026-12-10T15:40:18Z"
+  "as_of": "2026-12-10T16:06:21Z"
 }

@@ -1,11 +1,13 @@
 {
-  "geopolitica": "Persisten las tensiones en el golfo de Oman tras que EE.UU. inutilizara un petrolero comercial en medio del estancamiento de las conversaciones Iran-EE.UU., lo que mantiene una prima de riesgo geopolitico sobre los futuros de renta variable.",
-  "petroleo": "El Brent cotiza en la zona de 90-93 dolares por barril, con soporte por los ataques a petroleros en el estrecho de Ormuz, aunque el mercado le resta importancia ante temores de exceso de oferta global, limitando el traslado a inflacion y a la renta variable.",
-  "catalizador": "Los futuros del Nasdaq 100 cayeron hasta un 2.1% antes de recortar a cerca de 1% hacia las 03:01 ET, tras conocerse que Nscale (respaldada por Nvidia) pauso la construccion de un centro de datos de IA en Virginia Occidental que da soporte a Anthropic, golpeando el sentimiento tech/semis justo antes del dato de IPC de hoy.",
+  "geopolitica": "",
+  "petroleo": "WTI cotiza cerca de USD 82 y Brent cerca de USD 90 (OilPriceAPI, 06:56 ET), con el mercado aun digiriendo las sanciones del Tesoro de EEUU a una red naviera vinculada al petroleo irani cerca del Estrecho de Ormuz; una oferta mas ajustada presionaria costos y pesaria sobre el NQ.",
+  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1% en premarket (Benzinga/Yahoo Finance, ~07:30 ET) por temores de financiamiento en IA tras la pausa reportada en el proyecto Monarch de Nscale, mientras el mercado espera el dato de IPC de noviembre y la comparecencia de Jensen Huang (Nvidia) ante el Congreso.",
   "sources": [
-    "Bloomberg 03:01 ET",
-    "CNBC Live Updates 10/12",
-    "Oilprice.com 08/12"
+    "OilPriceAPI 06:56 ET",
+    "Kalkine ~05:00 ET",
+    "Benzinga ~07:30 ET",
+    "Yahoo Finance ~07:00 ET",
+    "TipRanks ~08:00 ET"
   ],
-  "as_of": "2026-12-10T13:05:59Z"
+  "as_of": "2026-12-10T13:38:35Z"
 }

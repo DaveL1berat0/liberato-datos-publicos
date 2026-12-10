@@ -1,12 +1,12 @@
 {
-  "geopolitica": "La tensión EE.UU.-China por espionaje y controles de exportación de chips, tras el testimonio de Jensen Huang ante el Congreso a inicios de diciembre, volvió a golpear hoy con el retraso del 10-Q de Nvidia por fallas de control interno, presionando a los futuros del Nasdaq 100.",
-  "petroleo": "El WTI cotiza en 82,20 USD y el Brent en 89,94 USD (06:56 ET), lastrados por el pronóstico de superávit de oferta de la AIE y la débil demanda de crudo venezolano por problemas de calidad, un freno leve para el apetito por riesgo en el NQ.",
-  "catalizador": "El IPC de noviembre se publica hoy a las 8:30 ET; antes de la apertura, los futuros del Nasdaq 100 llegaron a caer hasta 2% (moderando a -0,6%/-1%) tras conocerse que Nscale pausó la construcción de su centro de datos en Virginia Occidental para Anthropic, golpeando el trade de IA.",
+  "geopolitica": "",
+  "petroleo": "Brent cae a unos 89.9 USD/barril y WTI a 82.2 USD por exceso de oferta previsto por la AIE y un dolar mas fuerte, lo que resta presion inflacionaria y es un leve soporte para el NQ intradia.",
+  "catalizador": "La Fed subio tasas 25pb (segunda subida del ano) con un dot plot hawkish que senala 2-3 alzas mas en 2027, lo que hundio los futuros del Nasdaq 100 cerca de 1% en premarket mientras el mercado espera el CPI de las 8:30 ET, presionando al NQ a la baja.",
   "sources": [
-    "Bloomberg 03:01 ET (10/12/2026)",
-    "OilPriceAPI 06:56 ET (10/12/2026)",
-    "Bloomberg 09/12/2026 (Venezuela crude quality)",
-    "Axios/OPB 02/12/2026 (Huang testimony)"
+    "StockInvest.us premarket 05:14 ET",
+    "TradingKey 05:14 ET",
+    "OilPriceAPI 06:56 ET",
+    "Longbridge premarket 05:14 ET"
   ],
-  "as_of": "2026-12-10T17:06:00Z"
+  "as_of": "2026-12-10T18:05:17Z"
 }

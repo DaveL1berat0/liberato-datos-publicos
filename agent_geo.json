@@ -1,12 +1,11 @@
 {
   "geopolitica": "",
-  "petroleo": "El WTI opera cerca de USD 82 y el Brent cerca de USD 90, con sesgo bajista por un aumento mayor al esperado en los inventarios de crudo de EEUU y un dolar mas fuerte tras la Fed, aunque la tension en Medio Oriente pone un piso a los precios, por lo que el efecto sobre el NQ deberia ser limitado y mixto.",
-  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1.2% en el premercado mientras el mercado digiere la subida de tasas de 25 puntos basicos de la Fed del miercoles (guia hacia ~4.6% para fin de 2027) y espera el IPC de noviembre que se publica hoy a las 8:30 AM ET, dato que puede generar fuerte volatilidad intradia en el NQ.",
+  "petroleo": "Brent en torno a 89,77 USD y WTI en torno a 81,91-82,30 USD, planos a ligeramente a la baja por dolar fuerte y mayor inventario en EEUU, con piso de soporte por las tensiones persistentes en el Estrecho de Hormuz; impacto limitado y mixto sobre el NQ via energeticas e inflacion esperada.",
+  "catalizador": "La Fed (presidida por Kevin Warsh) subio tasas 25pb a 4,00%-4,25% el 9/dic por voto unanime y senalo nuevas alzas en 2027; el Nasdaq cayo hasta 1,5% intradia tras la conferencia de prensa antes de recortar perdidas, dejando un sesgo hawkish que puede presionar al NQ en la apertura de hoy.",
   "sources": [
-    "BLS/Benzinga 08:30 ET (IPC noviembre programado hoy)",
-    "TipRanks/Trading Economics - Fed sube tasas 25pb, 09 dic",
-    "Arab News/Nasdaq - petroleo premercado, 10 dic",
-    "Finscans/CNBC - futuros NQ premercado, 10 dic"
+    "Reuters 09/dic ~14:00 ET (decision FOMC, suba de 25pb)",
+    "Reuters/Investing.com 09/dic (reaccion Nasdaq tras conferencia de Warsh)",
+    "Reuters 10/dic (precios Brent/WTI)"
   ],
-  "as_of": "2026-12-10T12:05:38Z"
+  "as_of": "2026-12-10T12:39:29Z"
 }

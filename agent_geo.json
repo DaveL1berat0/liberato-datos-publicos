@@ -1,13 +1,12 @@
 {
-  "geopolitica": "",
-  "petroleo": "Brent cerro en 89.70 USD y WTI en 82.01 USD en la sesion del 9-dic (minimo de Brent en mas de dos semanas), presionados por el aumento de inventarios de crudo en EEUU (+2.4 millones de barriles, EIA) que compensa el riesgo de suministro por los ataques hutíes a infraestructura petrolera saudi y la tension en el Estrecho de Ormuz; el sesgo bajista del crudo es levemente favorable para el NQ al aliviar presion inflacionaria.",
-  "catalizador": "El IPC de noviembre en EEUU, publicado hoy por el BLS, mostro inflacion interanual estable en 3.7% (mensual -0.1%) pero el nucleo subio a 2.9% interanual, un dia despues de que la Fed subiera tasas 25 pb a un rango de 4.00%-4.25% y proyectara mas alzas en 2027, lo que mantiene presion bajista sobre el NQ en la sesion de hoy.",
+  "geopolitica": "Nvidia presento su 10-Q con retraso (9-dic) revelando debilidades materiales en controles financieros y mayor escrutinio por posible desvio de chips a China, lo que eleva el riesgo regulatorio en semiconductores y pesa sobre los pesos tecnologicos del NQ.",
+  "petroleo": "WTI cotiza en torno a 82.20 USD y Brent en 89.94 USD (10-dic, ~07:00 ET) tras caer ~0.3% el dia previo por un aumento mayor al esperado en inventarios de crudo en EEUU, senal de demanda debil sin presion inflacionaria adicional para el NQ.",
+  "catalizador": "La Fed subio tasas 25pb a 4.00%-4.25% el 9-dic con un dot plot hawkish que proyecta mas alzas en 2027, y los futuros del Nasdaq-100 caen ~0.7-0.9% en premarket de hoy a la espera del CPI de noviembre (8:30 ET), anticipando una apertura bajista en el NQ.",
   "sources": [
-    "EIA/FXStreet/Oilprice - Brent y WTI settlement (09-dic)",
-    "Reuters/Yahoo Finance - ataque huti a refineria saudi Ras Tanura (25-nov, riesgo geopolitico vigente sobre crudo)",
-    "CNBC - Fed rate decision live updates (09-dic)",
-    "BLS via Morningstar/Benzinga/StockAnalysis - November CPI report (10-dic, 08:30 ET)",
-    "CNBC - Premarket data Nasdaq-100 futures (10-dic, 06:09 ET)"
+    "Reuters/Investing.com 09-dic (Nvidia 10-Q)",
+    "CNBC 09-dic (decision Fed 25pb)",
+    "OilPriceAPI 10-dic 06:56 ET (WTI/Brent)",
+    "Investing.com 10-dic 08:31 ET (futuros Nasdaq-100)"
   ],
-  "as_of": "2026-12-10T14:06:19Z"
+  "as_of": "2026-12-10T14:39:18Z"
 }

@@ -1,12 +1,12 @@
 {
   "geopolitica": "",
-  "petroleo": "El Brent cotiza cerca de 90 USD/barril y el WTI en torno a 82 USD, con el dolar fuerte y el aumento de inventarios en EEUU compensando el riesgo de suministro en el Golfo Persico, lo que limita la presion inflacionaria para el NQ intradia.",
-  "catalizador": "El IPC de noviembre salio en linea (subyacente +0.2% m/m y 2.9% a/a, general -0.1% m/m y 3.7% a/a), pero el mercado asigna ~80% de probabilidad a una nueva subida de la Fed en enero y la pausa del proyecto de centro de datos de IA de Nscale (respaldado por Nvidia) en Virginia Occidental golpeo a las megacaps tecnologicas, hundiendo el Nasdaq 100 cerca de -3% en la sesion.",
+  "petroleo": "El WTI cotiza cerca de 82 USD/barril y el Brent en torno a 90 USD, con el aumento de inventarios en EEUU y el dolar fuerte tras la Fed compensando el riesgo de suministro en el Golfo Persico, lo que limita la presion inflacionaria para el NQ intradia.",
+  "catalizador": "La Fed, bajo el nuevo presidente Kevin Warsh, subio tasas el 9-dic un cuarto de punto a 4%-4.25% pese a la presion de Trump por recortes y proyecto dos alzas mas en 2027, lo que sigue presionando a la baja los futuros del Nasdaq-100 hoy ante el tono hawkish del dot-plot.",
   "sources": [
-    "Bloomberg 13:53 ET",
-    "Yahoo Finance 11:34 ET",
-    "Yahoo Finance 14:34 ET",
-    "OilPriceAPI 06:56 ET"
+    "CBS News 09-dic (decision FOMC)",
+    "CNBC 09-dic (Fed hawkish, outlook 2027)",
+    "Schaeffer's Research 09-dic (futuros NQ ante dot-plot)",
+    "Investing.com 10-dic (WTI/Brent)"
   ],
-  "as_of": "2026-12-10T20:05:42Z"
+  "as_of": "2026-12-10T21:07:38Z"
 }

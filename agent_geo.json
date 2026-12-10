@@ -1,11 +1,12 @@
 {
-  "geopolitica": "China advirtio represalias si EE.UU. avanza con nuevos controles a la exportacion de chips de IA incluidos en el proyecto de ley de defensa, lo que reaviva la tension tecnologica EEUU-China y presiona a los semiconductores dentro del NQ.",
-  "petroleo": "El Brent cae a unos USD 89.4 (minimo de mas de dos semanas) y el WTI a unos USD 81.7 por exceso de oferta en EE.UU. y un dolar mas fuerte tras la suba de tasas de la Fed, aunque los ataques a petroleros en el estrecho de Ormuz siguen dando soporte de fondo.",
-  "catalizador": "Los futuros del Nasdaq 100 llegaron a caer 2.1% y se estabilizaron cerca de -1% hacia las 03:01 ET tras conocerse que Nscale (vinculada a contratos con Anthropic) enfrenta una crisis de liquidez, reavivando el temor a una sobreinversion en infraestructura de IA.",
+  "geopolitica": "La tensión EE.UU.-China por espionaje y controles de exportación de chips, tras el testimonio de Jensen Huang ante el Congreso a inicios de diciembre, volvió a golpear hoy con el retraso del 10-Q de Nvidia por fallas de control interno, presionando a los futuros del Nasdaq 100.",
+  "petroleo": "El WTI cotiza en 82,20 USD y el Brent en 89,94 USD (06:56 ET), lastrados por el pronóstico de superávit de oferta de la AIE y la débil demanda de crudo venezolano por problemas de calidad, un freno leve para el apetito por riesgo en el NQ.",
+  "catalizador": "El IPC de noviembre se publica hoy a las 8:30 ET; antes de la apertura, los futuros del Nasdaq 100 llegaron a caer hasta 2% (moderando a -0,6%/-1%) tras conocerse que Nscale pausó la construcción de su centro de datos en Virginia Occidental para Anthropic, golpeando el trade de IA.",
   "sources": [
-    "Bloomberg 03:01 ET",
-    "CNBC 10 dic",
-    "Bloomberg 10 dic"
+    "Bloomberg 03:01 ET (10/12/2026)",
+    "OilPriceAPI 06:56 ET (10/12/2026)",
+    "Bloomberg 09/12/2026 (Venezuela crude quality)",
+    "Axios/OPB 02/12/2026 (Huang testimony)"
   ],
-  "as_of": "2026-12-10T16:06:21Z"
+  "as_of": "2026-12-10T17:06:00Z"
 }

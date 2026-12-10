@@ -1,12 +1,12 @@
 {
   "geopolitica": "",
-  "petroleo": "El Brent cotiza en torno a 90.1 USD/barril (+0.49% en el dia, segun Trading Economics), con el diferencial Brent-WTI ampliado por encima de 7 USD por el exceso de inventarios en EE.UU. tras la subida de tipos de la Fed, un nivel que mantiene cierta presion sobre sectores sensibles a costos de energia dentro del NQ.",
-  "catalizador": "La Fed subio tipos 25 pb a un rango de 4.00%-4.25% el 9-dic (voto unanime) y su dot plot señalo dos alzas mas en 2027, dejando a los futuros del Nasdaq a la espera del IPC de noviembre que se publica hoy a las 8:30 ET como proximo detonante de volatilidad antes de la apertura de las 9:30 ET.",
+  "petroleo": "El WTI opera cerca de USD 82 y el Brent cerca de USD 90, con sesgo bajista por un aumento mayor al esperado en los inventarios de crudo de EEUU y un dolar mas fuerte tras la Fed, aunque la tension en Medio Oriente pone un piso a los precios, por lo que el efecto sobre el NQ deberia ser limitado y mixto.",
+  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1.2% en el premercado mientras el mercado digiere la subida de tasas de 25 puntos basicos de la Fed del miercoles (guia hacia ~4.6% para fin de 2027) y espera el IPC de noviembre que se publica hoy a las 8:30 AM ET, dato que puede generar fuerte volatilidad intradia en el NQ.",
   "sources": [
-    "CNBC - Stock market today live updates (09-dic-2026)",
-    "TradingView News - NQ: Nasdaq Futures Slide 1% as Traders Digest Fed Hike (09-dic-2026)",
-    "TipRanks - Stock Market Today, Dec. 10: Futures Jittery Ahead of November CPI Data (10-dic-2026)",
-    "Trading Economics - Brent crude oil price (10-dic-2026)"
+    "BLS/Benzinga 08:30 ET (IPC noviembre programado hoy)",
+    "TipRanks/Trading Economics - Fed sube tasas 25pb, 09 dic",
+    "Arab News/Nasdaq - petroleo premercado, 10 dic",
+    "Finscans/CNBC - futuros NQ premercado, 10 dic"
   ],
-  "as_of": "2026-12-10T11:38:56Z"
+  "as_of": "2026-12-10T12:05:38Z"
 }

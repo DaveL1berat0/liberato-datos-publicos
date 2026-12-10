@@ -1,12 +1,10 @@
 {
   "geopolitica": "",
-  "petroleo": "Brent cae a unos 89.9 USD/barril y WTI a 82.2 USD por exceso de oferta previsto por la AIE y un dolar mas fuerte, lo que resta presion inflacionaria y es un leve soporte para el NQ intradia.",
-  "catalizador": "La Fed subio tasas 25pb (segunda subida del ano) con un dot plot hawkish que senala 2-3 alzas mas en 2027, lo que hundio los futuros del Nasdaq 100 cerca de 1% en premarket mientras el mercado espera el CPI de las 8:30 ET, presionando al NQ a la baja.",
+  "petroleo": "Brent cae 0.29% a 89.44 USD y WTI 0.4% a 81.67 USD (CNBC, 04:06 ET) por un dolar mas fuerte tras la subida de tasas de la Fed y expectativas de superavit de oferta; la tension en el estrecho de Hormuz limita la caida, presion bajista moderada sobre el NQ via sentimiento de riesgo.",
+  "catalizador": "El IPC de noviembre bajo 0.1% mensual con tasa anual en 3.7% (en linea) y nucleo en 2.9% (CNBC, 08:30 ET), un dia despues de que la Fed subiera tasas 25pb a 4% y señalara mas alzas en 2027; las acciones cayeron tras el dato, anadiendo presion bajista sobre el NQ intradia.",
   "sources": [
-    "StockInvest.us premarket 05:14 ET",
-    "TradingKey 05:14 ET",
-    "OilPriceAPI 06:56 ET",
-    "Longbridge premarket 05:14 ET"
+    "CNBC 04:06 ET",
+    "CNBC 08:30 ET"
   ],
-  "as_of": "2026-12-10T18:05:17Z"
+  "as_of": "2026-12-10T19:05:27Z"
 }

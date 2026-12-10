@@ -1,11 +1,11 @@
 {
-  "geopolitica": "",
-  "petroleo": "WTI cotiza cerca de 82,20 USD y Brent cerca de 89,94 USD (Brent -0,3%) tras un aumento mayor al esperado en los inventarios de crudo de EE.UU., aunque la tension en Oriente Medio limita la caida; la debilidad del crudo alivia presion inflacionaria y es un leve soporte para el NQ intradia.",
-  "catalizador": "La Fed senalo en su reunion del 9 de diciembre un tono mas hawkish, con mas subas de tasas previstas para 2027, lo que genero nerviosismo entre los operadores y presiono al Nasdaq tras un cierre mixto en Wall Street.",
+  "geopolitica": "El CEO de Nvidia, Jensen Huang, testifica hoy ante una audiencia clasificada del Comite de Inteligencia de la Camara de Representantes por sus vinculos con una presunta espia china y las investigaciones de la SEC, el DOJ y Comercio sobre controles de exportacion de chips a China, lo que mantiene la presion sobre el sector de semiconductores en el NQ (CNBC, 10 dic).",
+  "petroleo": "El Brent cotiza cerca de 89.94 dolares por barril (+0.28%) y el WTI en torno a 82.20 dolares esta mañana, sostenidos por el aumento de inventarios en EE.UU. y una oferta global amplia que compensan los riesgos de suministro en el Golfo Persico, un contexto que limita la presion inflacionaria sobre las acciones tecnologicas del NQ (OilPriceAPI, 06:56 ET).",
+  "catalizador": "El informe de IPC de noviembre, publicado hoy, mostro una inflacion anual sin cambios en 3.7% y desato una caida en el Dow mientras el Nasdaq retrocedia levemente, apenas un dia despues de la decision de tasas de la Fed del miercoles, lo que genera cautela de ultima hora antes de la apertura del NQ (Yahoo Finance, 10 dic).",
   "sources": [
-    "HDFC Sky 10-dic (06:56 ET) - precio petroleo",
-    "Yahoo Finance 09-dic - Fed senales subas 2027",
-    "CNBC 08-dic - mercado reacciona a pronostico Fed"
+    "CNBC 10 dic",
+    "Yahoo Finance 10 dic",
+    "OilPriceAPI 06:56 ET"
   ],
-  "as_of": "2026-12-10T15:05:55Z"
+  "as_of": "2026-12-10T15:40:18Z"
 }

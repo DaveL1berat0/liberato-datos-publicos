@@ -1,13 +1,13 @@
 {
   "geopolitica": "",
-  "petroleo": "WTI cotiza cerca de USD 82 y Brent cerca de USD 90 (OilPriceAPI, 06:56 ET), con el mercado aun digiriendo las sanciones del Tesoro de EEUU a una red naviera vinculada al petroleo irani cerca del Estrecho de Ormuz; una oferta mas ajustada presionaria costos y pesaria sobre el NQ.",
-  "catalizador": "Los futuros del Nasdaq-100 caen cerca de 1% en premarket (Benzinga/Yahoo Finance, ~07:30 ET) por temores de financiamiento en IA tras la pausa reportada en el proyecto Monarch de Nscale, mientras el mercado espera el dato de IPC de noviembre y la comparecencia de Jensen Huang (Nvidia) ante el Congreso.",
+  "petroleo": "Brent cerro en 89.70 USD y WTI en 82.01 USD en la sesion del 9-dic (minimo de Brent en mas de dos semanas), presionados por el aumento de inventarios de crudo en EEUU (+2.4 millones de barriles, EIA) que compensa el riesgo de suministro por los ataques hutíes a infraestructura petrolera saudi y la tension en el Estrecho de Ormuz; el sesgo bajista del crudo es levemente favorable para el NQ al aliviar presion inflacionaria.",
+  "catalizador": "El IPC de noviembre en EEUU, publicado hoy por el BLS, mostro inflacion interanual estable en 3.7% (mensual -0.1%) pero el nucleo subio a 2.9% interanual, un dia despues de que la Fed subiera tasas 25 pb a un rango de 4.00%-4.25% y proyectara mas alzas en 2027, lo que mantiene presion bajista sobre el NQ en la sesion de hoy.",
   "sources": [
-    "OilPriceAPI 06:56 ET",
-    "Kalkine ~05:00 ET",
-    "Benzinga ~07:30 ET",
-    "Yahoo Finance ~07:00 ET",
-    "TipRanks ~08:00 ET"
+    "EIA/FXStreet/Oilprice - Brent y WTI settlement (09-dic)",
+    "Reuters/Yahoo Finance - ataque huti a refineria saudi Ras Tanura (25-nov, riesgo geopolitico vigente sobre crudo)",
+    "CNBC - Fed rate decision live updates (09-dic)",
+    "BLS via Morningstar/Benzinga/StockAnalysis - November CPI report (10-dic, 08:30 ET)",
+    "CNBC - Premarket data Nasdaq-100 futures (10-dic, 06:09 ET)"
   ],
-  "as_of": "2026-12-10T13:38:35Z"
+  "as_of": "2026-12-10T14:06:19Z"
 }

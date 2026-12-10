@@ -1,11 +1,11 @@
 {
-  "geopolitica": "",
-  "petroleo": "Brent en torno a 89,77 USD y WTI en torno a 81,91-82,30 USD, planos a ligeramente a la baja por dolar fuerte y mayor inventario en EEUU, con piso de soporte por las tensiones persistentes en el Estrecho de Hormuz; impacto limitado y mixto sobre el NQ via energeticas e inflacion esperada.",
-  "catalizador": "La Fed (presidida por Kevin Warsh) subio tasas 25pb a 4,00%-4,25% el 9/dic por voto unanime y senalo nuevas alzas en 2027; el Nasdaq cayo hasta 1,5% intradia tras la conferencia de prensa antes de recortar perdidas, dejando un sesgo hawkish que puede presionar al NQ en la apertura de hoy.",
+  "geopolitica": "Persisten las tensiones en el golfo de Oman tras que EE.UU. inutilizara un petrolero comercial en medio del estancamiento de las conversaciones Iran-EE.UU., lo que mantiene una prima de riesgo geopolitico sobre los futuros de renta variable.",
+  "petroleo": "El Brent cotiza en la zona de 90-93 dolares por barril, con soporte por los ataques a petroleros en el estrecho de Ormuz, aunque el mercado le resta importancia ante temores de exceso de oferta global, limitando el traslado a inflacion y a la renta variable.",
+  "catalizador": "Los futuros del Nasdaq 100 cayeron hasta un 2.1% antes de recortar a cerca de 1% hacia las 03:01 ET, tras conocerse que Nscale (respaldada por Nvidia) pauso la construccion de un centro de datos de IA en Virginia Occidental que da soporte a Anthropic, golpeando el sentimiento tech/semis justo antes del dato de IPC de hoy.",
   "sources": [
-    "Reuters 09/dic ~14:00 ET (decision FOMC, suba de 25pb)",
-    "Reuters/Investing.com 09/dic (reaccion Nasdaq tras conferencia de Warsh)",
-    "Reuters 10/dic (precios Brent/WTI)"
+    "Bloomberg 03:01 ET",
+    "CNBC Live Updates 10/12",
+    "Oilprice.com 08/12"
   ],
-  "as_of": "2026-12-10T12:39:29Z"
+  "as_of": "2026-12-10T13:05:59Z"
 }

@@ -1,13 +1,12 @@
 {
-  "geopolitica": "Ataques con proyectiles a petroleros cerca de Fujairah (Golfo de Oman) desde el 5 de diciembre, el ultimo contra el buque indio Desh Viraat; TD Securities advierte una reprecificacion del riesgo geopolitico vinculado a Iran, con buques desviando transferencias ship-to-ship hacia Oman, lo que alimenta el sentimiento de aversion al riesgo que pesa sobre el NQ.",
-  "petroleo": "WTI cae a unos USD 81/barril y Brent se mantiene por debajo de USD 90 en la madrugada ET por pronosticos de superavit de oferta e inventarios en maximos en EEUU, a pesar del riesgo por los ataques a petroleros en el Golfo; un crudo mas barato alivia la presion inflacionaria y resulta marginalmente favorable para el NQ.",
-  "catalizador": "Futuros premercado caen (Dow -0.79%, S&P 500 -0.78%) mientras el mercado digiere la suba de tasas de la Fed del miercoles (el presidente Warsh señalo dos alzas mas en 2027) y espera el IPC de noviembre a las 8:30 ET, lo que mantiene al NQ en modo cauteloso antes del dato.",
+  "geopolitica": "",
+  "petroleo": "El Brent cotiza en torno a 90.1 USD/barril (+0.49% en el dia, segun Trading Economics), con el diferencial Brent-WTI ampliado por encima de 7 USD por el exceso de inventarios en EE.UU. tras la subida de tipos de la Fed, un nivel que mantiene cierta presion sobre sectores sensibles a costos de energia dentro del NQ.",
+  "catalizador": "La Fed subio tipos 25 pb a un rango de 4.00%-4.25% el 9-dic (voto unanime) y su dot plot señalo dos alzas mas en 2027, dejando a los futuros del Nasdaq a la espera del IPC de noviembre que se publica hoy a las 8:30 ET como proximo detonante de volatilidad antes de la apertura de las 9:30 ET.",
   "sources": [
-    "Bloomberg 09-dic (tanker shuttling Fujairah)",
-    "FXStreet 01:38 ET (WTI falls near $81)",
-    "Oilprice/TD Securities 07-dic (tanker attacks risk premium)",
-    "Benzinga/TMGM premercado 10-dic (CPI preview, futures)",
-    "Reuters/CNBC 09-dic (Fed rate hike, Warsh)"
+    "CNBC - Stock market today live updates (09-dic-2026)",
+    "TradingView News - NQ: Nasdaq Futures Slide 1% as Traders Digest Fed Hike (09-dic-2026)",
+    "TipRanks - Stock Market Today, Dec. 10: Futures Jittery Ahead of November CPI Data (10-dic-2026)",
+    "Trading Economics - Brent crude oil price (10-dic-2026)"
   ],
-  "as_of": "2026-12-10T11:05:23Z"
+  "as_of": "2026-12-10T11:38:56Z"
 }

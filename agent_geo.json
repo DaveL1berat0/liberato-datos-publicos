@@ -1,11 +1,13 @@
 {
-  "geopolitica": "Una votacion de la Camara de EEUU para limitar la guerra con Iran y la destitucion de Netanyahu redujeron la prima de riesgo geopolitico en Medio Oriente, lo que segun Reuters alivia el temor a escalada y podria sostener el apetito por riesgo en el NQ.",
-  "petroleo": "El Brent se desploma 5.4% a 85.28 dolares por barril, su nivel mas bajo desde agosto, tras la rebaja de la perspectiva de oferta de la AIE y el desplome de la prima de riesgo por Iran/Netanyahu (Reuters, 11:15 GMT / ~06:15 ET), una caida que de profundizarse aliviaria presion inflacionaria y seria marginalmente positiva para el NQ.",
-  "catalizador": "Los futuros del Nasdaq-100 siguen presionados por temores sobre el financiamiento de centros de datos de IA (tras la pausa de un proyecto de Nscale vinculado a Anthropic) y por una perspectiva mas hawkish de la Fed sobre tasas, segun FXStreet y Yahoo Finance.",
+  "geopolitica": "Tension tech/semis: Nvidia cayo 5.46% el jueves tras advertir sobre dificultades de financiamiento de sus socios de centros de datos de IA, reavivando el temor a una burbuja de IA que arrastra al sector tecnologico y presiona al NQ en el premarket de hoy.",
+  "petroleo": "El Brent baja cerca de 1.3% a unos 89 USD/barril y el WTI cae a unos 80.7 USD en la sesion de hoy, por expectativas de menor riesgo geopolitico en la guerra Iran-EEUU y exportaciones del Golfo Persico en maximos record, un alivio marginal que suele favorecer el apetito por riesgo en el NQ.",
+  "catalizador": "La Fed subio tasas 25pb el miercoles a 4.00%-4.25% con un dot plot mas agresivo (mediana 2027 en 4.625% vs 4.125% previo), lo que detono una fuerte liquidacion de activos de riesgo -el S&P 500 cerro -2.91% y el Nasdaq 100 -3.25% el jueves- y mantiene presionado al NQ en el premarket de hoy.",
   "sources": [
-    "Reuters ~06:15 ET",
-    "FXStreet ~07:22 ET",
-    "Yahoo Finance ~09:18 ET"
+    "Saxo Bank Market Quick Take 11 dic 2026 (premarket)",
+    "Saxo Bank Options Brief 11 dic 2026 (premarket)",
+    "XTB Daily Summary 09 dic 2026",
+    "Investrade Morning Preview 11 dic 2026 (premarket)",
+    "HDFC Sky / FinScans 11 dic 2026"
   ],
-  "as_of": "2026-12-11T12:32:53Z"
+  "as_of": "2026-12-11T13:06:09Z"
 }

@@ -1,13 +1,10 @@
 {
-  "geopolitica": "Tension tech/semis: Nvidia cayo 5.46% el jueves tras advertir sobre dificultades de financiamiento de sus socios de centros de datos de IA, reavivando el temor a una burbuja de IA que arrastra al sector tecnologico y presiona al NQ en el premarket de hoy.",
-  "petroleo": "El Brent baja cerca de 1.3% a unos 89 USD/barril y el WTI cae a unos 80.7 USD en la sesion de hoy, por expectativas de menor riesgo geopolitico en la guerra Iran-EEUU y exportaciones del Golfo Persico en maximos record, un alivio marginal que suele favorecer el apetito por riesgo en el NQ.",
-  "catalizador": "La Fed subio tasas 25pb el miercoles a 4.00%-4.25% con un dot plot mas agresivo (mediana 2027 en 4.625% vs 4.125% previo), lo que detono una fuerte liquidacion de activos de riesgo -el S&P 500 cerro -2.91% y el Nasdaq 100 -3.25% el jueves- y mantiene presionado al NQ en el premarket de hoy.",
-  "sources": [
-    "Saxo Bank Market Quick Take 11 dic 2026 (premarket)",
-    "Saxo Bank Options Brief 11 dic 2026 (premarket)",
-    "XTB Daily Summary 09 dic 2026",
-    "Investrade Morning Preview 11 dic 2026 (premarket)",
-    "HDFC Sky / FinScans 11 dic 2026"
-  ],
-  "as_of": "2026-12-11T13:06:09Z"
+ "geopolitica": "Irán intensifica ataques en Ormuz, aunque el crudo cae tras el voto del jueves en la Cámara de EE. UU. para frenar la guerra con Irán y la salida de Netanyahu del cargo; futuros del Nasdaq-100 +0,1% hacia las 08:01 ET.",
+ "petroleo": "A las 06:15 ET el Brent caía 5,4% a 85,28 $ y el WTI 5,5% a 77,41 $, por la resolución de la Cámara sobre Irán y el relevo de Netanyahu; sin efecto directo reportado en el NQ.",
+ "catalizador": "",
+ "sources": [
+  "Reuters (vía MarineLink) 06:15 ET",
+  "Bloomberg (vía Swissinfo) 08:01 ET"
+ ],
+ "as_of": "2026-12-11T13:31:07Z"
 }

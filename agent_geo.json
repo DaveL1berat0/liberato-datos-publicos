@@ -1,12 +1,11 @@
 {
-  "geopolitica": "",
-  "petroleo": "El WTI cotiza cerca de 82 USD/barril y el Brent en torno a 90 USD, con el aumento de inventarios en EEUU y el dolar fuerte tras la Fed compensando el riesgo de suministro en el Golfo Persico, lo que limita la presion inflacionaria para el NQ intradia.",
-  "catalizador": "La Fed, bajo el nuevo presidente Kevin Warsh, subio tasas el 9-dic un cuarto de punto a 4%-4.25% pese a la presion de Trump por recortes y proyecto dos alzas mas en 2027, lo que sigue presionando a la baja los futuros del Nasdaq-100 hoy ante el tono hawkish del dot-plot.",
+  "geopolitica": "Una votacion de la Camara de EEUU para limitar la guerra con Iran y la destitucion de Netanyahu redujeron la prima de riesgo geopolitico en Medio Oriente, lo que segun Reuters alivia el temor a escalada y podria sostener el apetito por riesgo en el NQ.",
+  "petroleo": "El Brent se desploma 5.4% a 85.28 dolares por barril, su nivel mas bajo desde agosto, tras la rebaja de la perspectiva de oferta de la AIE y el desplome de la prima de riesgo por Iran/Netanyahu (Reuters, 11:15 GMT / ~06:15 ET), una caida que de profundizarse aliviaria presion inflacionaria y seria marginalmente positiva para el NQ.",
+  "catalizador": "Los futuros del Nasdaq-100 siguen presionados por temores sobre el financiamiento de centros de datos de IA (tras la pausa de un proyecto de Nscale vinculado a Anthropic) y por una perspectiva mas hawkish de la Fed sobre tasas, segun FXStreet y Yahoo Finance.",
   "sources": [
-    "CBS News 09-dic (decision FOMC)",
-    "CNBC 09-dic (Fed hawkish, outlook 2027)",
-    "Schaeffer's Research 09-dic (futuros NQ ante dot-plot)",
-    "Investing.com 10-dic (WTI/Brent)"
+    "Reuters ~06:15 ET",
+    "FXStreet ~07:22 ET",
+    "Yahoo Finance ~09:18 ET"
   ],
-  "as_of": "2026-12-10T21:07:38Z"
+  "as_of": "2026-12-11T12:32:53Z"
 }
